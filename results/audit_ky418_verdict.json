@@ -1,0 +1,23 @@
+{
+  "round": 1,
+  "claim_id": 2,
+  "verification_mode": "offline_read_only_audit",
+  "overall_verdict": "CONFIRMED_WITH_MINOR_CAVEATS",
+  "evidence_bundle_sha256": "7852e2fca1b83526e9f949b2c7ff38a73ce6281a6037e94ec1c94ccd44233a5e",
+  "claims": {
+    "C5_KY418": {
+      "verdict": "VERIFIED_TIER1",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 7,
+      "remediation_applied": "Fixed Proof Sheet 3 bottom-right motion title to exact Gaia3 1.842\" (3.568\"/hr) and qualified 5:2 resonance as 'Candidate 5:2-Res'; explicitly documented 3-star 0-DOF Gaia3 interpolation on small 2007 OFF cutouts (corroborated to 0.1-0.2\" by LSDR10 static stars + pixel-accurate visual overlay), MC clipping behind 401.7x effective p_FP multiplier (unclipped union bound 2.09e-3 still << 0.01), and pre-Gaia3 vs post-Gaia3 WCS check provenance."
+    },
+    "C6_WAVE2_A2_BOUNDED_NULL": {
+      "verdict": "VERIFIED_HONEST_NULL",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 2,
+      "remediation_applied": "Explicitly reported 21 attempted (9 raw CCDs inspected: 8 empty sky + 1 static LSDR10 star; 1 CCD gap; 11 NOIRLab >32s ReadTimeouts; 0 moving hits) and noted depth/5\"-search-radius bounds."
+    }
+  }
+}

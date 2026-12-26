@@ -1,0 +1,36 @@
+{
+  "round": 1,
+  "verification_mode": "offline_read_only_audit",
+  "overall_verdict": "CONFIRMED_WITH_MINOR_CAVEATS",
+  "evidence_bundle_sha256": "8ee0dcf18043faa7cafa9916ccf280f4fafb4951e73f328d69705fe7eabaf3a8",
+  "claims": {
+    "C1": {
+      "verdict": "VERIFIED_TIER1",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 4,
+      "remediation_applied": "Fixed stale OFF-SNR verdict string in tier1_2025_NK560_final_locked.json, fixed cutout East-left x-tick sign and Night 2 seeing-halo subtitle on Proof Sheet 1, and documented SNR/aperture definitions and 2.16-deg LOO denominator."
+    },
+    "C2": {
+      "verdict": "VERIFIED_TIER1",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 4,
+      "remediation_applied": "Added N=10 parallax subset footnote on Proof Sheet 2 Panel B, explicitly distinguished 936/2,726 (34.3%) affected obs vs 942 (34.6%) 7-night total and 231 serialized / 261 total Horizons-receipted obs, and corrected MPC80 col-72 catalog code 'c' label to USNO-A2.0 in dossier."
+    },
+    "C3": {
+      "verdict": "VERIFIED_HONEST_NULL",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 3,
+      "remediation_applied": "Updated Proof Sheet 2 Panel D to display Poisson 95% CL bounds (<0.015 for 0/200, <0.030 for 0/100) and added '(NULL)' tag to bar 5; flagged the 11.98\" unconverged known-MBA chain in Track B1's 38-object summary."
+    },
+    "C4": {
+      "verdict": "VERIFIED_TIER1",
+      "defects_blocker": 0,
+      "defects_major": 0,
+      "defects_minor": 2,
+      "remediation_applied": "Extended reproduce_all_findings.py Check 1 to assert absence of packed K25Nu0K and raw M002501 alongside 2025 NK560 and K309_21577."
+    }
+  }
+}

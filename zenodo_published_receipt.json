@@ -1,0 +1,89 @@
+{
+  "record_id": "25513030",
+  "doi": "10.5281/zenodo.25513030",
+  "doi_url": "https://doi.org/10.5281/zenodo.25513030",
+  "record_url": "https://zenodo.org/records/25513030",
+  "concept_doi": "10.5281/zenodo.25513029",
+  "orcid": "0009-0001-9422-5934",
+  "mpc_w84_2025nk560": "2026-12-21T20:42:43.063_0000CRPd",
+  "mpc_568_2015ky418": "2026-12-22T04:17:01.220_0000CRT9",
+  "files_count": 15,
+  "files": [
+    {
+      "key": "mpc608_20040421_repaired_minus3h_153obs.mpc80",
+      "size": 12393,
+      "checksum": "md5:e8a2c1f5065cae5ee852190b3119b9eb"
+    },
+    {
+      "key": "horizon1_fits_2025nk560_v1.zip",
+      "size": 257261,
+      "checksum": "md5:12ffe6f3ab56f8dbd8bb7cd607eb8b84"
+    },
+    {
+      "key": "PROOF_SHEET_3_2015_KY418_CFHT_ON_VS_OFF.webp",
+      "size": 138682,
+      "checksum": "md5:9dcedab5d4395cc1cc086e5b284425cb"
+    },
+    {
+      "key": "horizon1_catalogs_results_and_code_v1.zip",
+      "size": 378055,
+      "checksum": "md5:daaf6b0da810935e00ee6b1ef0a6b375"
+    },
+    {
+      "key": "horizon1_fits_2015ky418_part2_v1.zip",
+      "size": 75703,
+      "checksum": "md5:5fff1a1e4502dd78a318ac2264b3812e"
+    },
+    {
+      "key": "MANIFEST_SHA256.txt",
+      "size": 6294,
+      "checksum": "md5:1b277cdf73a40d8bea617926002a1030"
+    },
+    {
+      "key": "mpc_submit_W84_2025NK560_ades2022.psv",
+      "size": 1065,
+      "checksum": "md5:e49d04795d592ceb9bd7379aaacbd21e"
+    },
+    {
+      "key": "CITATION.cff",
+      "size": 433,
+      "checksum": "md5:80ffca7f0cfea1a7762e132d7da676bf"
+    },
+    {
+      "key": "README.md",
+      "size": 3134,
+      "checksum": "md5:61038939a6df738cdcc54022966cf9f7"
+    },
+    {
+      "key": "mpc608_20000429_repaired_minus88p016s_54obs.mpc80",
+      "size": 4374,
+      "checksum": "md5:267e75cb42d360f39177b12529158280"
+    },
+    {
+      "key": "PROOF_SHEET_2_MPC608_FORENSICS_AND_SELF_LINK.webp",
+      "size": 95704,
+      "checksum": "md5:61a233d4e73130ae3a93b5e3f7943695"
+    },
+    {
+      "key": "reproduce_all_findings.py",
+      "size": 18817,
+      "checksum": "md5:1bbaad08d4acfce39c2215c53b3a7dbf"
+    },
+    {
+      "key": "mpc_submit_568_2015KY418_ades2022.psv",
+      "size": 1483,
+      "checksum": "md5:27a302b21634f8ffc0abc7b606ceb6af"
+    },
+    {
+      "key": "horizon1_fits_2015ky418_part1_v1.zip",
+      "size": 747356,
+      "checksum": "md5:81728729e9afdb632324c64a27c23f35"
+    },
+    {
+      "key": "PROOF_SHEET_1_2025_NK560_ON_VS_OFF.webp",
+      "size": 142186,
+      "checksum": "md5:76634809e19ed7e967953125307f3569"
+    }
+  ],
+  "published_utc": "2026-12-22T04:48:56.246760+00:00"
+}

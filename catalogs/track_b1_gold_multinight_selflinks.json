@@ -1,0 +1,2708 @@
+{
+  "primary_kp_2014_GR53": {
+    "designation": "(652920) 2014 GR53",
+    "trk_ids": [
+      "K309_19707",
+      "K309_19228"
+    ],
+    "dt_days": 123.69385,
+    "sep_deg": 3.31894,
+    "n_obs": 9,
+    "blind_linker_recovered": true,
+    "blind_vrms_as_hr": 0.1501,
+    "blind_chi2_vel": 0.951,
+    "blind_dH": 0.115,
+    "rebound_11body_1d_rms_as": 0.0526,
+    "rebound_bound_r23_1d_rms_as": 0.074,
+    "rebound_bound_r23_elem": {
+      "a": 163.4,
+      "e": 0.8593,
+      "i_deg": 40.65,
+      "q": 23.0
+    },
+    "mpcorb_true_elem": {
+      "a": 203.9707,
+      "e": 0.88918,
+      "i_deg": 42.076,
+      "q": 22.6
+    },
+    "mpcorb_11body_backprop_seps_as": {
+      "K309_19707": 0.51,
+      "K309_19228": 0.36
+    },
+    "null_control_efp": "0/100 (0/50 ROT + 0/50 PERM -> E[FP] < 0.01)",
+    "itf_extra_bridges": []
+  },
+  "gold_3plus_night_objects_efp_lt_0p005": {
+    "count": 38,
+    "by_tracklet_count": {
+      "3": 35,
+      "4": 2,
+      "5": 1
+    },
+    "uncat_2b_count": 7,
+    "objects": [
+      {
+        "n_trks": 5,
+        "n_nights": 5,
+        "trk_ids": [
+          "K309_16263",
+          "K309_10139",
+          "K309_08077",
+          "K309_06312",
+          "K309_07029"
+        ],
+        "idxs": [
+          16263,
+          10139,
+          8077,
+          6312,
+          7029
+        ],
+        "filts": [
+          "r",
+          "r",
+          "r",
+          "i",
+          "g"
+        ],
+        "mags": [
+          18.0,
+          17.8,
+          18.05,
+          18.3,
+          20.0
+        ],
+        "span_d": 89.65,
+        "n_obs": 23,
+        "rms_1d_as": 0.0832,
+        "max_2d_as": 0.2592,
+        "best_posB_2b": 0.011,
+        "best_vr_2b": 0.1701,
+        "a": 2.3838,
+        "e": 0.10907,
+        "i_deg": 7.264,
+        "q": 2.1238,
+        "r_au": 2.5083,
+        "mpc_verdict": "KNOWN_MPC: (36757) 2000 RY71"
+      },
+      {
+        "n_trks": 4,
+        "n_nights": 4,
+        "trk_ids": [
+          "K309_13702",
+          "K309_10622",
+          "K309_05777",
+          "K309_06468"
+        ],
+        "idxs": [
+          13702,
+          10622,
+          5777,
+          6468
+        ],
+        "filts": [
+          "g",
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          22.9,
+          21.2,
+          23.4,
+          22.4
+        ],
+        "span_d": 105.81,
+        "n_obs": 19,
+        "rms_1d_as": 0.0805,
+        "max_2d_as": 0.2907,
+        "best_posB_2b": 0.339,
+        "best_vr_2b": 0.0563,
+        "a": 3.1417,
+        "e": 0.06083,
+        "i_deg": 0.377,
+        "q": 2.9506,
+        "r_au": 3.2602,
+        "mpc_verdict": "KNOWN_MPC: (40117) 1998 QG21"
+      },
+      {
+        "n_trks": 4,
+        "n_nights": 4,
+        "trk_ids": [
+          "K309_14733",
+          "K309_13838",
+          "K309_10794",
+          "K309_15236"
+        ],
+        "idxs": [
+          14733,
+          13838,
+          10794,
+          15236
+        ],
+        "filts": [
+          "g",
+          "i",
+          "g",
+          "i"
+        ],
+        "mags": [
+          19.8,
+          19.2,
+          19.8,
+          20.0
+        ],
+        "span_d": 150.66,
+        "n_obs": 16,
+        "rms_1d_as": 11.9793,
+        "max_2d_as": 26.3102,
+        "best_posB_2b": 0.107,
+        "best_vr_2b": 0.2338,
+        "a": 2.98,
+        "e": 0.09719,
+        "i_deg": 1.225,
+        "q": 2.6904,
+        "r_au": 3.2396,
+        "mpc_verdict": "1_NODE_MATCH: (64583) 2001 WS84 (sep=711\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_09867",
+          "K309_06387",
+          "K309_06996"
+        ],
+        "idxs": [
+          9867,
+          6387,
+          6996
+        ],
+        "filts": [
+          "r",
+          "i",
+          "g"
+        ],
+        "mags": [
+          20.8,
+          21.25,
+          22.6
+        ],
+        "span_d": 59.79,
+        "n_obs": 12,
+        "rms_1d_as": 0.0283,
+        "max_2d_as": 0.0906,
+        "best_posB_2b": 0.076,
+        "best_vr_2b": 0.2074,
+        "a": 2.4216,
+        "e": 0.15745,
+        "i_deg": 3.491,
+        "q": 2.0403,
+        "r_au": 2.6581,
+        "mpc_verdict": "KNOWN_MPC: 2014 QU485"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_16882",
+          "K309_17012",
+          "K309_17326"
+        ],
+        "idxs": [
+          16882,
+          17012,
+          17326
+        ],
+        "filts": [
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          21.45,
+          21.15,
+          21.35
+        ],
+        "span_d": 20.04,
+        "n_obs": 12,
+        "rms_1d_as": 0.0356,
+        "max_2d_as": 0.1083,
+        "best_posB_2b": 0.34,
+        "best_vr_2b": 0.211,
+        "a": 3.2006,
+        "e": 0.05862,
+        "i_deg": 5.824,
+        "q": 3.013,
+        "r_au": 3.3872,
+        "mpc_verdict": "1_NODE_MATCH: (72648) 2001 FY42 (sep=790\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_09861",
+          "K309_09903",
+          "K309_06543"
+        ],
+        "idxs": [
+          9861,
+          9903,
+          6543
+        ],
+        "filts": [
+          "u",
+          "u",
+          "u"
+        ],
+        "mags": [
+          20.3,
+          20.9,
+          20.1
+        ],
+        "span_d": 22.92,
+        "n_obs": 11,
+        "rms_1d_as": 0.0366,
+        "max_2d_as": 0.0824,
+        "best_posB_2b": 0.049,
+        "best_vr_2b": 0.2456,
+        "a": 3.19,
+        "e": 0.12516,
+        "i_deg": 1.54,
+        "q": 2.7908,
+        "r_au": 2.8918,
+        "mpc_verdict": "KNOWN_MPC: 2018 GS36"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_16919",
+          "K309_17010",
+          "K309_17352"
+        ],
+        "idxs": [
+          16919,
+          17010,
+          17352
+        ],
+        "filts": [
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          22.6,
+          22.6,
+          22.6
+        ],
+        "span_d": 20.02,
+        "n_obs": 15,
+        "rms_1d_as": 0.0366,
+        "max_2d_as": 0.1068,
+        "best_posB_2b": 0.07,
+        "best_vr_2b": 0.1223,
+        "a": 3.0571,
+        "e": 0.13112,
+        "i_deg": 2.767,
+        "q": 2.6563,
+        "r_au": 2.7315,
+        "mpc_verdict": "KNOWN_MPC: 2019 JJ151"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_16278",
+          "K309_15540",
+          "K309_12022"
+        ],
+        "idxs": [
+          16278,
+          15540,
+          12022
+        ],
+        "filts": [
+          "r",
+          "g",
+          "r"
+        ],
+        "mags": [
+          18.7,
+          19.1,
+          18.7
+        ],
+        "span_d": 31.89,
+        "n_obs": 12,
+        "rms_1d_as": 0.0384,
+        "max_2d_as": 0.0792,
+        "best_posB_2b": 0.121,
+        "best_vr_2b": 0.2379,
+        "a": 3.1994,
+        "e": 0.17153,
+        "i_deg": 1.768,
+        "q": 2.6506,
+        "r_au": 3.7445,
+        "mpc_verdict": "1_NODE_MATCH: (797059) 2010 XA23 (sep=1066\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_02426",
+          "K309_02264",
+          "K309_01629"
+        ],
+        "idxs": [
+          2426,
+          2264,
+          1629
+        ],
+        "filts": [
+          "g",
+          "r",
+          "i"
+        ],
+        "mags": [
+          21.15,
+          20.7,
+          21.9
+        ],
+        "span_d": 43.95,
+        "n_obs": 12,
+        "rms_1d_as": 0.0397,
+        "max_2d_as": 0.0905,
+        "best_posB_2b": 0.091,
+        "best_vr_2b": 0.2385,
+        "a": 2.555,
+        "e": 0.25974,
+        "i_deg": 11.484,
+        "q": 1.8913,
+        "r_au": 2.6815,
+        "mpc_verdict": "KNOWN_MPC: (244514) 2002 TS172"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_14761",
+          "K309_10684",
+          "K309_05138"
+        ],
+        "idxs": [
+          14761,
+          10684,
+          5138
+        ],
+        "filts": [
+          "g",
+          "g",
+          "r"
+        ],
+        "mags": [
+          23.6,
+          23.2,
+          23.35
+        ],
+        "span_d": 71.73,
+        "n_obs": 14,
+        "rms_1d_as": 0.0417,
+        "max_2d_as": 0.1115,
+        "best_posB_2b": 0.639,
+        "best_vr_2b": 0.198,
+        "a": 3.0341,
+        "e": 0.09288,
+        "i_deg": 8.169,
+        "q": 2.7523,
+        "r_au": 3.1634,
+        "mpc_verdict": "1_NODE_MATCH: (499643) 2010 VB49 (sep=477\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_14547",
+          "K309_10745",
+          "K309_03927"
+        ],
+        "idxs": [
+          14547,
+          10745,
+          3927
+        ],
+        "filts": [
+          "i",
+          "g",
+          "g"
+        ],
+        "mags": [
+          19.5,
+          19.8,
+          21.05
+        ],
+        "span_d": 76.78,
+        "n_obs": 14,
+        "rms_1d_as": 0.0422,
+        "max_2d_as": 0.1073,
+        "best_posB_2b": 0.249,
+        "best_vr_2b": 0.2084,
+        "a": 2.5737,
+        "e": 0.11332,
+        "i_deg": 15.222,
+        "q": 2.2821,
+        "r_au": 2.6576,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_18642",
+          "K309_18287",
+          "K309_18256"
+        ],
+        "idxs": [
+          18642,
+          18287,
+          18256
+        ],
+        "filts": [
+          "g",
+          "i",
+          "g"
+        ],
+        "mags": [
+          21.8,
+          21.5,
+          22.2
+        ],
+        "span_d": 24.92,
+        "n_obs": 13,
+        "rms_1d_as": 0.0423,
+        "max_2d_as": 0.1078,
+        "best_posB_2b": 0.077,
+        "best_vr_2b": 0.2643,
+        "a": 3.1289,
+        "e": 0.03724,
+        "i_deg": 11.479,
+        "q": 3.0124,
+        "r_au": 3.1178,
+        "mpc_verdict": "1_NODE_MATCH: (678066) 2017 FE171 (sep=476\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_12952",
+          "K309_10954",
+          "K309_06393"
+        ],
+        "idxs": [
+          12952,
+          10954,
+          6393
+        ],
+        "filts": [
+          "r",
+          "r",
+          "i"
+        ],
+        "mags": [
+          21.5,
+          21.1,
+          21.1
+        ],
+        "span_d": 68.71,
+        "n_obs": 11,
+        "rms_1d_as": 0.0425,
+        "max_2d_as": 0.1195,
+        "best_posB_2b": 0.43,
+        "best_vr_2b": 0.0837,
+        "a": 5.0516,
+        "e": 0.13879,
+        "i_deg": 2.668,
+        "q": 4.3505,
+        "r_au": 5.7431,
+        "mpc_verdict": "KNOWN_11B: (171253) 2005 NJ12 (Jupiter Trojan, 1.1\" 11-body)"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_17238",
+          "K309_17092",
+          "K309_17398"
+        ],
+        "idxs": [
+          17238,
+          17092,
+          17398
+        ],
+        "filts": [
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          21.2,
+          20.85,
+          20.9
+        ],
+        "span_d": 20.0,
+        "n_obs": 13,
+        "rms_1d_as": 0.0427,
+        "max_2d_as": 0.0897,
+        "best_posB_2b": 0.158,
+        "best_vr_2b": 0.2272,
+        "a": 2.217,
+        "e": 0.17467,
+        "i_deg": 2.369,
+        "q": 1.8298,
+        "r_au": 2.5364,
+        "mpc_verdict": "KNOWN_MPC: (72056) 2000 YT8"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_11458",
+          "K309_11138",
+          "K309_10055"
+        ],
+        "idxs": [
+          11458,
+          11138,
+          10055
+        ],
+        "filts": [
+          "i",
+          "g",
+          "r"
+        ],
+        "mags": [
+          19.9,
+          20.3,
+          19.6
+        ],
+        "span_d": 23.12,
+        "n_obs": 15,
+        "rms_1d_as": 0.0449,
+        "max_2d_as": 0.1267,
+        "best_posB_2b": 0.044,
+        "best_vr_2b": 0.1082,
+        "a": 2.1814,
+        "e": 0.04657,
+        "i_deg": 4.476,
+        "q": 2.0798,
+        "r_au": 2.1403,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_15490",
+          "K309_09543",
+          "K309_07898"
+        ],
+        "idxs": [
+          15490,
+          9543,
+          7898
+        ],
+        "filts": [
+          "g",
+          "u",
+          "g"
+        ],
+        "mags": [
+          19.85,
+          21.8,
+          21.6
+        ],
+        "span_d": 79.75,
+        "n_obs": 11,
+        "rms_1d_as": 0.0478,
+        "max_2d_as": 0.1133,
+        "best_posB_2b": 0.118,
+        "best_vr_2b": 0.2567,
+        "a": 2.4388,
+        "e": 0.20038,
+        "i_deg": 3.745,
+        "q": 1.9501,
+        "r_au": 2.7674,
+        "mpc_verdict": "1_NODE_MATCH: (22352) Fujiwarakenjiro (sep=505\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_06260",
+          "K309_05022",
+          "K309_04966"
+        ],
+        "idxs": [
+          6260,
+          5022,
+          4966
+        ],
+        "filts": [
+          "g",
+          "r",
+          "i"
+        ],
+        "mags": [
+          20.65,
+          20.4,
+          20.5
+        ],
+        "span_d": 20.93,
+        "n_obs": 12,
+        "rms_1d_as": 0.048,
+        "max_2d_as": 0.1422,
+        "best_posB_2b": 0.024,
+        "best_vr_2b": 0.1521,
+        "a": 3.1727,
+        "e": 0.09856,
+        "i_deg": 16.183,
+        "q": 2.86,
+        "r_au": 3.4658,
+        "mpc_verdict": "KNOWN_MPC: (92034) 1999 VP179"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_13465",
+          "K309_13604",
+          "K309_12703"
+        ],
+        "idxs": [
+          13465,
+          13604,
+          12703
+        ],
+        "filts": [
+          "g",
+          "r",
+          "g"
+        ],
+        "mags": [
+          19.9,
+          19.55,
+          21.4
+        ],
+        "span_d": 32.97,
+        "n_obs": 13,
+        "rms_1d_as": 0.0519,
+        "max_2d_as": 0.1347,
+        "best_posB_2b": 0.041,
+        "best_vr_2b": 0.2981,
+        "a": 2.6212,
+        "e": 0.21645,
+        "i_deg": 3.574,
+        "q": 2.0538,
+        "r_au": 2.1555,
+        "mpc_verdict": "1_NODE_MATCH: (78004) 2002 JK51 (sep=1183\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_05748",
+          "K309_05111",
+          "K309_06508"
+        ],
+        "idxs": [
+          5748,
+          5111,
+          6508
+        ],
+        "filts": [
+          "r",
+          "r",
+          "r"
+        ],
+        "mags": [
+          20.5,
+          20.4,
+          21.15
+        ],
+        "span_d": 48.92,
+        "n_obs": 14,
+        "rms_1d_as": 0.0519,
+        "max_2d_as": 0.1348,
+        "best_posB_2b": 0.134,
+        "best_vr_2b": 0.1998,
+        "a": 3.2174,
+        "e": 0.09518,
+        "i_deg": 17.74,
+        "q": 2.9111,
+        "r_au": 3.4192,
+        "mpc_verdict": "1_NODE_MATCH: (867040) 2015 UT48 (sep=718\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_13868",
+          "K309_06451",
+          "K309_11516"
+        ],
+        "idxs": [
+          13868,
+          6451,
+          11516
+        ],
+        "filts": [
+          "i",
+          "r",
+          "g"
+        ],
+        "mags": [
+          18.6,
+          19.4,
+          20.8
+        ],
+        "span_d": 124.89,
+        "n_obs": 14,
+        "rms_1d_as": 0.0522,
+        "max_2d_as": 0.1433,
+        "best_posB_2b": 0.178,
+        "best_vr_2b": 0.1294,
+        "a": 2.8904,
+        "e": 0.06235,
+        "i_deg": 1.099,
+        "q": 2.7101,
+        "r_au": 3.0372,
+        "mpc_verdict": "1_NODE_MATCH: (406964) 2009 PM19 (sep=160\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_08587",
+          "K309_08790",
+          "K309_11561"
+        ],
+        "idxs": [
+          8587,
+          8790,
+          11561
+        ],
+        "filts": [
+          "g",
+          "r",
+          "g"
+        ],
+        "mags": [
+          21.9,
+          21.5,
+          22.8
+        ],
+        "span_d": 80.94,
+        "n_obs": 14,
+        "rms_1d_as": 0.0527,
+        "max_2d_as": 0.1602,
+        "best_posB_2b": 0.73,
+        "best_vr_2b": 0.2517,
+        "a": 3.1846,
+        "e": 0.14438,
+        "i_deg": 5.249,
+        "q": 2.7248,
+        "r_au": 3.5655,
+        "mpc_verdict": "1_NODE_MATCH: (65599) 3079 T-3 (sep=518\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_20304",
+          "K309_18294",
+          "K309_18259"
+        ],
+        "idxs": [
+          20304,
+          18294,
+          18259
+        ],
+        "filts": [
+          "g",
+          "i",
+          "g"
+        ],
+        "mags": [
+          21.8,
+          21.7,
+          22.2
+        ],
+        "span_d": 53.87,
+        "n_obs": 12,
+        "rms_1d_as": 0.0528,
+        "max_2d_as": 0.1321,
+        "best_posB_2b": 0.213,
+        "best_vr_2b": 0.2567,
+        "a": 2.7943,
+        "e": 0.22999,
+        "i_deg": 10.352,
+        "q": 2.1517,
+        "r_au": 3.2343,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_13676",
+          "K309_09654",
+          "K309_05806"
+        ],
+        "idxs": [
+          13676,
+          9654,
+          5806
+        ],
+        "filts": [
+          "g",
+          "i",
+          "r"
+        ],
+        "mags": [
+          20.45,
+          18.8,
+          20.5
+        ],
+        "span_d": 104.74,
+        "n_obs": 13,
+        "rms_1d_as": 0.0533,
+        "max_2d_as": 0.1677,
+        "best_posB_2b": 0.393,
+        "best_vr_2b": 0.2014,
+        "a": 2.637,
+        "e": 0.07952,
+        "i_deg": 2.363,
+        "q": 2.4273,
+        "r_au": 2.7084,
+        "mpc_verdict": "1_NODE_MATCH: (842456) 2015 VH114 (sep=823\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_16884",
+          "K309_17009",
+          "K309_17351"
+        ],
+        "idxs": [
+          16884,
+          17009,
+          17351
+        ],
+        "filts": [
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          22.75,
+          22.3,
+          22.2
+        ],
+        "span_d": 20.02,
+        "n_obs": 14,
+        "rms_1d_as": 0.0569,
+        "max_2d_as": 0.1469,
+        "best_posB_2b": 0.018,
+        "best_vr_2b": 0.17,
+        "a": 2.1821,
+        "e": 0.1884,
+        "i_deg": 5.045,
+        "q": 1.771,
+        "r_au": 2.1846,
+        "mpc_verdict": "1_NODE_MATCH: (735364) 2015 FG316 (sep=1366\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_15294",
+          "K309_06660",
+          "K309_09702"
+        ],
+        "idxs": [
+          15294,
+          6660,
+          9702
+        ],
+        "filts": [
+          "r",
+          "g",
+          "i"
+        ],
+        "mags": [
+          19.45,
+          20.3,
+          20.8
+        ],
+        "span_d": 119.78,
+        "n_obs": 12,
+        "rms_1d_as": 0.0588,
+        "max_2d_as": 0.1751,
+        "best_posB_2b": 0.671,
+        "best_vr_2b": 0.162,
+        "a": 2.9023,
+        "e": 0.12725,
+        "i_deg": 1.813,
+        "q": 2.5329,
+        "r_au": 3.2508,
+        "mpc_verdict": "KNOWN_MPC: (30427) 2000 LX8"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_16809",
+          "K309_17055",
+          "K309_17379"
+        ],
+        "idxs": [
+          16809,
+          17055,
+          17379
+        ],
+        "filts": [
+          "g",
+          "r",
+          "r"
+        ],
+        "mags": [
+          21.3,
+          20.7,
+          20.8
+        ],
+        "span_d": 20.04,
+        "n_obs": 13,
+        "rms_1d_as": 0.0603,
+        "max_2d_as": 0.171,
+        "best_posB_2b": 0.093,
+        "best_vr_2b": 0.2753,
+        "a": 2.2287,
+        "e": 0.17394,
+        "i_deg": 2.386,
+        "q": 1.841,
+        "r_au": 2.3628,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_08601",
+          "K309_08826",
+          "K309_11511"
+        ],
+        "idxs": [
+          8601,
+          8826,
+          11511
+        ],
+        "filts": [
+          "g",
+          "r",
+          "g"
+        ],
+        "mags": [
+          22.5,
+          22.2,
+          23.9
+        ],
+        "span_d": 80.92,
+        "n_obs": 13,
+        "rms_1d_as": 0.0621,
+        "max_2d_as": 0.1453,
+        "best_posB_2b": 0.639,
+        "best_vr_2b": 0.2352,
+        "a": 2.9348,
+        "e": 0.14367,
+        "i_deg": 1.649,
+        "q": 2.5131,
+        "r_au": 3.3156,
+        "mpc_verdict": "KNOWN_MPC: (219883) 2002 EB38"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_14779",
+          "K309_13862",
+          "K309_07290"
+        ],
+        "idxs": [
+          14779,
+          13862,
+          7290
+        ],
+        "filts": [
+          "g",
+          "i",
+          "g"
+        ],
+        "mags": [
+          21.5,
+          20.7,
+          21.5
+        ],
+        "span_d": 48.85,
+        "n_obs": 14,
+        "rms_1d_as": 0.0622,
+        "max_2d_as": 0.1819,
+        "best_posB_2b": 0.177,
+        "best_vr_2b": 0.3298,
+        "a": 3.1463,
+        "e": 0.117,
+        "i_deg": 0.319,
+        "q": 2.7781,
+        "r_au": 2.79,
+        "mpc_verdict": "1_NODE_MATCH: (887157) 2001 FK241 (sep=251\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_06230",
+          "K309_05005",
+          "K309_04959"
+        ],
+        "idxs": [
+          6230,
+          5005,
+          4959
+        ],
+        "filts": [
+          "g",
+          "r",
+          "i"
+        ],
+        "mags": [
+          21.9,
+          21.7,
+          22.3
+        ],
+        "span_d": 20.93,
+        "n_obs": 13,
+        "rms_1d_as": 0.0624,
+        "max_2d_as": 0.1436,
+        "best_posB_2b": 0.026,
+        "best_vr_2b": 0.2678,
+        "a": 3.1442,
+        "e": 0.11837,
+        "i_deg": 9.032,
+        "q": 2.772,
+        "r_au": 2.9738,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_14268",
+          "K309_04882",
+          "K309_04645"
+        ],
+        "idxs": [
+          14268,
+          4882,
+          4645
+        ],
+        "filts": [
+          "r",
+          "r",
+          "g"
+        ],
+        "mags": [
+          22.5,
+          22.8,
+          23.4
+        ],
+        "span_d": 57.79,
+        "n_obs": 11,
+        "rms_1d_as": 0.0634,
+        "max_2d_as": 0.1628,
+        "best_posB_2b": 0.107,
+        "best_vr_2b": 0.2391,
+        "a": 2.3063,
+        "e": 0.08932,
+        "i_deg": 0.793,
+        "q": 2.1003,
+        "r_au": 2.4889,
+        "mpc_verdict": "KNOWN_MPC: (486083) 2012 UF42"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_09815",
+          "K309_08083",
+          "K309_07902"
+        ],
+        "idxs": [
+          9815,
+          8083,
+          7902
+        ],
+        "filts": [
+          "r",
+          "r",
+          "g"
+        ],
+        "mags": [
+          20.4,
+          20.8,
+          22.3
+        ],
+        "span_d": 60.82,
+        "n_obs": 12,
+        "rms_1d_as": 0.0634,
+        "max_2d_as": 0.1608,
+        "best_posB_2b": 0.339,
+        "best_vr_2b": 0.189,
+        "a": 3.0358,
+        "e": 0.10382,
+        "i_deg": 1.225,
+        "q": 2.7207,
+        "r_au": 2.9897,
+        "mpc_verdict": "KNOWN_MPC: (15887) Daveclark"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_06276",
+          "K309_05047",
+          "K309_04994"
+        ],
+        "idxs": [
+          6276,
+          5047,
+          4994
+        ],
+        "filts": [
+          "g",
+          "r",
+          "i"
+        ],
+        "mags": [
+          21.4,
+          21.2,
+          21.1
+        ],
+        "span_d": 20.93,
+        "n_obs": 13,
+        "rms_1d_as": 0.0735,
+        "max_2d_as": 0.2748,
+        "best_posB_2b": 0.027,
+        "best_vr_2b": 0.2014,
+        "a": 2.2996,
+        "e": 0.17452,
+        "i_deg": 3.692,
+        "q": 1.8983,
+        "r_au": 1.953,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_14769",
+          "K309_10644",
+          "K309_06520"
+        ],
+        "idxs": [
+          14769,
+          10644,
+          6520
+        ],
+        "filts": [
+          "g",
+          "g",
+          "r"
+        ],
+        "mags": [
+          22.95,
+          22.1,
+          24.6
+        ],
+        "span_d": 99.72,
+        "n_obs": 12,
+        "rms_1d_as": 0.075,
+        "max_2d_as": 0.1956,
+        "best_posB_2b": 0.987,
+        "best_vr_2b": 0.3268,
+        "a": 2.7061,
+        "e": 0.23138,
+        "i_deg": 2.022,
+        "q": 2.0799,
+        "r_au": 2.7302,
+        "mpc_verdict": "1_NODE_MATCH: (660101) 1998 SH179 (sep=574\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_09843",
+          "K309_06364",
+          "K309_06990"
+        ],
+        "idxs": [
+          9843,
+          6364,
+          6990
+        ],
+        "filts": [
+          "r",
+          "i",
+          "g"
+        ],
+        "mags": [
+          21.6,
+          22.0,
+          23.9
+        ],
+        "span_d": 59.79,
+        "n_obs": 14,
+        "rms_1d_as": 0.0879,
+        "max_2d_as": 0.2436,
+        "best_posB_2b": 0.483,
+        "best_vr_2b": 0.338,
+        "a": 2.5852,
+        "e": 0.096,
+        "i_deg": 2.441,
+        "q": 2.3371,
+        "r_au": 2.6749,
+        "mpc_verdict": "KNOWN_MPC: (617044) 2002 TX155"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_08606",
+          "K309_08821",
+          "K309_15240"
+        ],
+        "idxs": [
+          8606,
+          8821,
+          15240
+        ],
+        "filts": [
+          "g",
+          "r",
+          "i"
+        ],
+        "mags": [
+          21.6,
+          21.1,
+          22.25
+        ],
+        "span_d": 101.91,
+        "n_obs": 10,
+        "rms_1d_as": 0.0881,
+        "max_2d_as": 0.2507,
+        "best_posB_2b": 0.606,
+        "best_vr_2b": 0.1427,
+        "a": 3.1513,
+        "e": 0.17386,
+        "i_deg": 0.609,
+        "q": 2.6034,
+        "r_au": 3.5813,
+        "mpc_verdict": "1_NODE_MATCH: 2003 QY80 (sep=479\")"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_20269",
+          "K309_18282",
+          "K309_18248"
+        ],
+        "idxs": [
+          20269,
+          18282,
+          18248
+        ],
+        "filts": [
+          "r",
+          "i",
+          "g"
+        ],
+        "mags": [
+          21.3,
+          21.7,
+          22.4
+        ],
+        "span_d": 52.91,
+        "n_obs": 13,
+        "rms_1d_as": 0.093,
+        "max_2d_as": 0.2782,
+        "best_posB_2b": 0.313,
+        "best_vr_2b": 0.2639,
+        "a": 2.7707,
+        "e": 0.09879,
+        "i_deg": 10.375,
+        "q": 2.497,
+        "r_au": 3.0173,
+        "mpc_verdict": "KNOWN_MPC: 2024 RN160"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_10119",
+          "K309_08070",
+          "K309_06334"
+        ],
+        "idxs": [
+          10119,
+          8070,
+          6334
+        ],
+        "filts": [
+          "r",
+          "r",
+          "i"
+        ],
+        "mags": [
+          20.2,
+          20.5,
+          20.4
+        ],
+        "span_d": 21.83,
+        "n_obs": 14,
+        "rms_1d_as": 0.1272,
+        "max_2d_as": 0.5184,
+        "best_posB_2b": 0.049,
+        "best_vr_2b": 0.3371,
+        "a": 2.5519,
+        "e": 0.13094,
+        "i_deg": 14.357,
+        "q": 2.2178,
+        "r_au": 2.6934,
+        "mpc_verdict": "UNCAT_2B"
+      },
+      {
+        "n_trks": 3,
+        "n_nights": 3,
+        "trk_ids": [
+          "K309_11454",
+          "K309_11145",
+          "K309_10058"
+        ],
+        "idxs": [
+          11454,
+          11145,
+          10058
+        ],
+        "filts": [
+          "i",
+          "g",
+          "r"
+        ],
+        "mags": [
+          22.7,
+          22.5,
+          22.2
+        ],
+        "span_d": 23.12,
+        "n_obs": 14,
+        "rms_1d_as": 0.1937,
+        "max_2d_as": 0.8109,
+        "best_posB_2b": 0.112,
+        "best_vr_2b": 0.3084,
+        "a": 2.6336,
+        "e": 0.21634,
+        "i_deg": 3.413,
+        "q": 2.0638,
+        "r_au": 2.9977,
+        "mpc_verdict": "KNOWN_MPC: 2011 UD178"
+      }
+    ]
+  },
+  "top_uncataloged_outer_ss_2night": {
+    "label": "CENT_TROJ_2N_00938",
+    "trk_ids": [
+      "K309_00938",
+      "K309_00972"
+    ],
+    "filts": [
+      "g",
+      "r"
+    ],
+    "mags": [
+      24.2,
+      23.3
+    ],
+    "g_minus_r": 0.9,
+    "n_obs": 10,
+    "arc_days": 0.9521,
+    "dt_hr": 22.501,
+    "sep_deg": 0.0696,
+    "vrms_2b": 0.275,
+    "chi2_vel": 1.941,
+    "dH": 0.898,
+    "rebound_11body_free_1d_rms_as": 0.0611,
+    "bound_distance_manifold_1d_rms_as": {
+      "r_2.6AU_mba": 0.7423,
+      "r_4.0AU_hilda": 0.3501,
+      "r_5.2AU_trojan": 0.2256,
+      "r_8.0AU_centaur": 0.1091,
+      "r_11.0AU_centaur": 0.0948
+    },
+    "null_control_efp": "0/100 (0/50 ROT, 0/50 PERM -> E[FP] < 0.01 for dt<=1.5d, sep<=0.10d, r>=5.5, vr<=0.30, c2<=2.5)",
+    "mpcorb_11body_vet": "UNCATALOGED (0/400 outer-SS MPCORB objects within 18deg/6deg-plane matched; nearest 1458\"; no 2-body match in all 1.6M MPCORB); explicit 11-body REBOUND check of closest 2-body Trojan (546218) 2010 TK210 ruled it out at 7,004\"/7,012\".",
+    "itf_same_opp_bridges": [],
+    "physical_interpretation": "Clean 10-obs 2-night g+r (g-r=+0.90) uncataloged faint outer-SS/Centaur/Trojan candidate (MBA distances r<=3 AU rejected at >10 sigma by diurnal parallax + curvature; r=8-11 AU Centaur/high-i fits to 0.095\" 1D RMS)."
+  },
+  "prograde_at_opp_high_e_mba_excluded": {
+    "criteria": "E >= 135 deg, dlam > +0.5\"/hr, rate <= 15\"/hr, rms <= 0.20\", exact 3D Admissible Region excludes normal MBA (a<=4.5, e<=0.45, i<=35)",
+    "count": 9,
+    "candidates": [
+      {
+        "id": "K309_00304",
+        "idx": 304,
+        "orig_trk": "M000037",
+        "n": 3,
+        "filt": "i",
+        "mag": 21.2,
+        "mjd_mid": 55968.185112,
+        "dt_min": 14.13,
+        "ra": 130.429708,
+        "dec": 1.913769,
+        "vx": 5.731,
+        "vy": -8.92,
+        "rate": 10.602,
+        "rms": 0.003,
+        "E_deg": 161.73,
+        "dlam": 8.222,
+        "dbeta": -7.057,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.7,
+          "max_r_prograde": 1.77,
+          "r_bound_range": [
+            1.03,
+            1.77
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.75,
+            9.38
+          ],
+          "mags": [
+            21.1,
+            21.9,
+            21.2
+          ],
+          "mag_span": 0.8
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.68,
+          "e_min_prog_rgt15": 0.68,
+          "min_i_rgt15_e06": null
+        }
+      },
+      {
+        "id": "K309_00896",
+        "idx": 896,
+        "orig_trk": "M000112",
+        "n": 3,
+        "filt": "r",
+        "mag": 24.2,
+        "mjd_mid": 55974.163171,
+        "dt_min": 13.47,
+        "ra": 132.308653,
+        "dec": 2.685333,
+        "vx": 7.343,
+        "vy": 2.673,
+        "rate": 7.815,
+        "rms": 0.035,
+        "E_deg": 160.12,
+        "dlam": 6.526,
+        "dbeta": 4.6,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.3,
+          "max_r_prograde": 1.84,
+          "r_bound_range": [
+            1.04,
+            1.84
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            6.73,
+            6.73
+          ],
+          "mags": [
+            24.2,
+            23.7,
+            24.4
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.614,
+          "e_min_prog_rgt15": 0.614,
+          "min_i_rgt15_e06": null
+        }
+      },
+      {
+        "id": "K309_14569",
+        "idx": 14569,
+        "orig_trk": "M001686",
+        "n": 3,
+        "filt": "i",
+        "mag": 23.5,
+        "mjd_mid": 55991.274174,
+        "dt_min": 9.42,
+        "ra": 184.575736,
+        "dec": 0.523852,
+        "vx": 5.739,
+        "vy": -9.558,
+        "rate": 11.149,
+        "rms": 0.072,
+        "E_deg": 160.8,
+        "dlam": 9.068,
+        "dbeta": -6.496,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 1.2,
+          "max_r_prograde": 1.88,
+          "r_bound_range": [
+            1.04,
+            1.88
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.67,
+            4.75
+          ],
+          "mags": [
+            23.6,
+            23.5,
+            23.4
+          ],
+          "mag_span": 0.2
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.504,
+          "e_min_prog_rgt15": 0.504,
+          "min_i_rgt15_e06": 1.5
+        }
+      },
+      {
+        "id": "K309_14571",
+        "idx": 14571,
+        "orig_trk": "M001686",
+        "n": 3,
+        "filt": "i",
+        "mag": 23.0,
+        "mjd_mid": 55991.274174,
+        "dt_min": 9.42,
+        "ra": 185.430903,
+        "dec": 0.475241,
+        "vx": 12.42,
+        "vy": 6.375,
+        "rate": 13.96,
+        "rms": 0.06,
+        "E_deg": 159.97,
+        "dlam": 8.885,
+        "dbeta": 10.776,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 1.6,
+          "max_r_prograde": 1.92,
+          "r_bound_range": [
+            1.04,
+            1.92
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.67,
+            4.75
+          ],
+          "mags": [
+            23.0,
+            22.8,
+            23.5
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.524,
+          "e_min_prog_rgt15": 0.524,
+          "min_i_rgt15_e06": 2.1
+        }
+      },
+      {
+        "id": "K309_20768",
+        "idx": 20768,
+        "orig_trk": "M002401",
+        "n": 3,
+        "filt": "r",
+        "mag": 22.9,
+        "mjd_mid": 56751.331979,
+        "dt_min": 13.47,
+        "ra": 223.326958,
+        "dec": 2.164148,
+        "vx": 13.357,
+        "vy": -5.346,
+        "rate": 14.387,
+        "rms": 0.047,
+        "E_deg": 148.86,
+        "dlam": 15.08,
+        "dbeta": -1.031,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 6.7,
+          "max_r_prograde": 1.93,
+          "r_bound_range": [
+            1.04,
+            1.93
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            6.73,
+            6.73
+          ],
+          "mags": [
+            22.9,
+            22.8,
+            23.8
+          ],
+          "mag_span": 1.0
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.458,
+          "e_min_prog_rgt15": 0.458,
+          "min_i_rgt15_e06": 6.9
+        }
+      },
+      {
+        "id": "K309_21093",
+        "idx": 21093,
+        "orig_trk": "M002438",
+        "n": 3,
+        "filt": "g",
+        "mag": 24.6,
+        "mjd_mid": 56035.322446,
+        "dt_min": 7.42,
+        "ra": 225.040736,
+        "dec": -2.440519,
+        "vx": -3.632,
+        "vy": -14.553,
+        "rate": 15.0,
+        "rms": 0.064,
+        "E_deg": 159.72,
+        "dlam": 0.762,
+        "dbeta": -14.981,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.0,
+          "max_r_prograde": 2.02,
+          "r_bound_range": [
+            1.05,
+            2.02
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            3.75,
+            3.67
+          ],
+          "mags": [
+            24.7,
+            24.2,
+            24.6
+          ],
+          "mag_span": 0.5
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.466,
+          "e_min_prog_rgt15": 0.466,
+          "min_i_rgt15_e06": 6.0
+        }
+      },
+      {
+        "id": "K309_21905",
+        "idx": 21905,
+        "orig_trk": "M002536",
+        "n": 3,
+        "filt": "u",
+        "mag": 24.1,
+        "mjd_mid": 56866.216497,
+        "dt_min": 10.95,
+        "ra": 332.465583,
+        "dec": -33.39363,
+        "vx": 13.065,
+        "vy": -5.993,
+        "rate": 14.374,
+        "rms": 0.06,
+        "E_deg": 153.31,
+        "dlam": 10.515,
+        "dbeta": -10.474,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 7.2,
+          "max_r_prograde": 1.92,
+          "r_bound_range": [
+            1.06,
+            1.92
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.97,
+            5.98
+          ],
+          "mags": [
+            24.1,
+            24.2,
+            23.8
+          ],
+          "mag_span": 0.4
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.501,
+          "e_min_prog_rgt15": 0.501,
+          "min_i_rgt15_e06": 7.1
+        }
+      },
+      {
+        "id": "K309_23290",
+        "idx": 23290,
+        "orig_trk": "M002686",
+        "n": 3,
+        "filt": "r",
+        "mag": 22.1,
+        "mjd_mid": 56160.313788,
+        "dt_min": 20.23,
+        "ra": 346.136125,
+        "dec": -32.833287,
+        "vx": 4.085,
+        "vy": 9.85,
+        "rate": 10.663,
+        "rms": 0.05,
+        "E_deg": 154.79,
+        "dlam": 8.675,
+        "dbeta": 7.18,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 8.5,
+          "max_r_prograde": 1.81,
+          "r_bound_range": [
+            1.06,
+            1.81
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            13.48,
+            6.75
+          ],
+          "mags": [
+            22.1,
+            22.0,
+            22.3
+          ],
+          "mag_span": 0.3
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.583,
+          "e_min_prog_rgt15": 0.583,
+          "min_i_rgt15_e06": 8.5
+        }
+      },
+      {
+        "id": "K309_23574",
+        "idx": 23574,
+        "orig_trk": "M002717",
+        "n": 4,
+        "filt": "u",
+        "mag": 22.85,
+        "mjd_mid": 55809.311658,
+        "dt_min": 14.63,
+        "ra": 349.692563,
+        "dec": -32.51541,
+        "vx": 8.096,
+        "vy": 7.267,
+        "rate": 10.879,
+        "rms": 0.175,
+        "E_deg": 153.84,
+        "dlam": 11.592,
+        "dbeta": 3.031,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 9.1,
+          "max_r_prograde": 1.77,
+          "r_bound_range": [
+            1.05,
+            1.77
+          ]
+        },
+        "obs_check": {
+          "n": 4,
+          "dts_min": [
+            4.92,
+            4.82,
+            4.9
+          ],
+          "mags": [
+            23.1,
+            22.9,
+            22.4,
+            22.8
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.642,
+          "e_min_prog_rgt15": 0.642,
+          "min_i_rgt15_e06": null
+        }
+      }
+    ],
+    "all_15_prograde_opp_audited": [
+      {
+        "id": "K309_00304",
+        "idx": 304,
+        "orig_trk": "M000037",
+        "n": 3,
+        "filt": "i",
+        "mag": 21.2,
+        "mjd_mid": 55968.185112,
+        "dt_min": 14.13,
+        "ra": 130.429708,
+        "dec": 1.913769,
+        "vx": 5.731,
+        "vy": -8.92,
+        "rate": 10.602,
+        "rms": 0.003,
+        "E_deg": 161.73,
+        "dlam": 8.222,
+        "dbeta": -7.057,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.7,
+          "max_r_prograde": 1.77,
+          "r_bound_range": [
+            1.03,
+            1.77
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.75,
+            9.38
+          ],
+          "mags": [
+            21.1,
+            21.9,
+            21.2
+          ],
+          "mag_span": 0.8
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.68,
+          "e_min_prog_rgt15": 0.68,
+          "min_i_rgt15_e06": null
+        }
+      },
+      {
+        "id": "K309_00896",
+        "idx": 896,
+        "orig_trk": "M000112",
+        "n": 3,
+        "filt": "r",
+        "mag": 24.2,
+        "mjd_mid": 55974.163171,
+        "dt_min": 13.47,
+        "ra": 132.308653,
+        "dec": 2.685333,
+        "vx": 7.343,
+        "vy": 2.673,
+        "rate": 7.815,
+        "rms": 0.035,
+        "E_deg": 160.12,
+        "dlam": 6.526,
+        "dbeta": 4.6,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.3,
+          "max_r_prograde": 1.84,
+          "r_bound_range": [
+            1.04,
+            1.84
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            6.73,
+            6.73
+          ],
+          "mags": [
+            24.2,
+            23.7,
+            24.4
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.614,
+          "e_min_prog_rgt15": 0.614,
+          "min_i_rgt15_e06": null
+        }
+      },
+      {
+        "id": "K309_09616",
+        "idx": 9616,
+        "orig_trk": "M001118",
+        "n": 3,
+        "filt": "g",
+        "mag": 24.2,
+        "mjd_mid": 55986.378804,
+        "dt_min": 15.43,
+        "ra": 180.446458,
+        "dec": 0.113398,
+        "vx": 5.099,
+        "vy": 9.188,
+        "rate": 10.508,
+        "rms": 0.076,
+        "E_deg": 159.65,
+        "dlam": 1.024,
+        "dbeta": 10.458,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 2.4,
+          "max_r_prograde": 2.14,
+          "r_bound_range": [
+            1.04,
+            2.14
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            3.75,
+            11.68
+          ],
+          "mags": [
+            24.0,
+            24.3,
+            24.2
+          ],
+          "mag_span": 0.3
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.427,
+          "e_min_prog_rgt15": 0.427,
+          "min_i_rgt15_e06": 2.5
+        }
+      },
+      {
+        "id": "K309_11629",
+        "idx": 11629,
+        "orig_trk": "M001352",
+        "n": 4,
+        "filt": "i",
+        "mag": 22.55,
+        "mjd_mid": 57066.251349,
+        "dt_min": 14.23,
+        "ra": 182.058417,
+        "dec": 0.194389,
+        "vx": 7.59,
+        "vy": 9.108,
+        "rate": 11.856,
+        "rms": 0.044,
+        "E_deg": 142.17,
+        "dlam": 3.344,
+        "dbeta": 11.375,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 2.9,
+          "max_r_prograde": 2.67,
+          "r_bound_range": [
+            1.03,
+            2.67
+          ]
+        },
+        "obs_check": {
+          "n": 4,
+          "dts_min": [
+            4.77,
+            4.73,
+            4.73
+          ],
+          "mags": [
+            22.5,
+            22.7,
+            22.6,
+            22.3
+          ],
+          "mag_span": 0.4
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.173,
+          "e_min_prog_rgt15": 0.173,
+          "min_i_rgt15_e06": 2.9
+        }
+      },
+      {
+        "id": "K309_14569",
+        "idx": 14569,
+        "orig_trk": "M001686",
+        "n": 3,
+        "filt": "i",
+        "mag": 23.5,
+        "mjd_mid": 55991.274174,
+        "dt_min": 9.42,
+        "ra": 184.575736,
+        "dec": 0.523852,
+        "vx": 5.739,
+        "vy": -9.558,
+        "rate": 11.149,
+        "rms": 0.072,
+        "E_deg": 160.8,
+        "dlam": 9.068,
+        "dbeta": -6.496,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 1.2,
+          "max_r_prograde": 1.88,
+          "r_bound_range": [
+            1.04,
+            1.88
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.67,
+            4.75
+          ],
+          "mags": [
+            23.6,
+            23.5,
+            23.4
+          ],
+          "mag_span": 0.2
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.504,
+          "e_min_prog_rgt15": 0.504,
+          "min_i_rgt15_e06": 1.5
+        }
+      },
+      {
+        "id": "K309_14571",
+        "idx": 14571,
+        "orig_trk": "M001686",
+        "n": 3,
+        "filt": "i",
+        "mag": 23.0,
+        "mjd_mid": 55991.274174,
+        "dt_min": 9.42,
+        "ra": 185.430903,
+        "dec": 0.475241,
+        "vx": 12.42,
+        "vy": 6.375,
+        "rate": 13.96,
+        "rms": 0.06,
+        "E_deg": 159.97,
+        "dlam": 8.885,
+        "dbeta": 10.776,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 1.6,
+          "max_r_prograde": 1.92,
+          "r_bound_range": [
+            1.04,
+            1.92
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.67,
+            4.75
+          ],
+          "mags": [
+            23.0,
+            22.8,
+            23.5
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.524,
+          "e_min_prog_rgt15": 0.524,
+          "min_i_rgt15_e06": 2.1
+        }
+      },
+      {
+        "id": "K309_18566",
+        "idx": 18566,
+        "orig_trk": "M002142",
+        "n": 3,
+        "filt": "i",
+        "mag": 23.6,
+        "mjd_mid": 56375.229445,
+        "dt_min": 17.22,
+        "ra": 214.769472,
+        "dec": -2.368315,
+        "vx": 5.257,
+        "vy": -2.387,
+        "rate": 5.774,
+        "rms": 0.038,
+        "E_deg": 148.5,
+        "dlam": 5.857,
+        "dbeta": -0.502,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 4.1,
+          "max_r_prograde": 2.26,
+          "r_bound_range": [
+            1.04,
+            2.26
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            5.68,
+            11.53
+          ],
+          "mags": [
+            23.6,
+            23.2,
+            23.7
+          ],
+          "mag_span": 0.5
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.299,
+          "e_min_prog_rgt15": 0.299,
+          "min_i_rgt15_e06": 4.1
+        }
+      },
+      {
+        "id": "K309_20042",
+        "idx": 20042,
+        "orig_trk": "M002316",
+        "n": 3,
+        "filt": "i",
+        "mag": 22.6,
+        "mjd_mid": 56021.166968,
+        "dt_min": 19.82,
+        "ra": 222.013542,
+        "dec": 2.557926,
+        "vx": 4.537,
+        "vy": 1.514,
+        "rate": 4.783,
+        "rms": 0.024,
+        "E_deg": 150.29,
+        "dlam": 4.037,
+        "dbeta": 2.848,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 6.6,
+          "max_r_prograde": 2.17,
+          "r_bound_range": [
+            1.04,
+            2.17
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            9.93,
+            9.88
+          ],
+          "mags": [
+            22.4,
+            22.9,
+            22.6
+          ],
+          "mag_span": 0.5
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.372,
+          "e_min_prog_rgt15": 0.372,
+          "min_i_rgt15_e06": 6.6
+        }
+      },
+      {
+        "id": "K309_20768",
+        "idx": 20768,
+        "orig_trk": "M002401",
+        "n": 3,
+        "filt": "r",
+        "mag": 22.9,
+        "mjd_mid": 56751.331979,
+        "dt_min": 13.47,
+        "ra": 223.326958,
+        "dec": 2.164148,
+        "vx": 13.357,
+        "vy": -5.346,
+        "rate": 14.387,
+        "rms": 0.047,
+        "E_deg": 148.86,
+        "dlam": 15.08,
+        "dbeta": -1.031,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 6.7,
+          "max_r_prograde": 1.93,
+          "r_bound_range": [
+            1.04,
+            1.93
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            6.73,
+            6.73
+          ],
+          "mags": [
+            22.9,
+            22.8,
+            23.8
+          ],
+          "mag_span": 1.0
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.458,
+          "e_min_prog_rgt15": 0.458,
+          "min_i_rgt15_e06": 6.9
+        }
+      },
+      {
+        "id": "K309_21093",
+        "idx": 21093,
+        "orig_trk": "M002438",
+        "n": 3,
+        "filt": "g",
+        "mag": 24.6,
+        "mjd_mid": 56035.322446,
+        "dt_min": 7.42,
+        "ra": 225.040736,
+        "dec": -2.440519,
+        "vx": -3.632,
+        "vy": -14.553,
+        "rate": 15.0,
+        "rms": 0.064,
+        "E_deg": 159.72,
+        "dlam": 0.762,
+        "dbeta": -14.981,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 5.0,
+          "max_r_prograde": 2.02,
+          "r_bound_range": [
+            1.05,
+            2.02
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            3.75,
+            3.67
+          ],
+          "mags": [
+            24.7,
+            24.2,
+            24.6
+          ],
+          "mag_span": 0.5
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.466,
+          "e_min_prog_rgt15": 0.466,
+          "min_i_rgt15_e06": 6.0
+        }
+      },
+      {
+        "id": "K309_21607",
+        "idx": 21607,
+        "orig_trk": "M002504",
+        "n": 4,
+        "filt": "g",
+        "mag": 23.9,
+        "mjd_mid": 56922.075295,
+        "dt_min": 18.18,
+        "ra": 329.417719,
+        "dec": -30.990521,
+        "vx": 2.472,
+        "vy": 4.497,
+        "rate": 5.132,
+        "rms": 0.061,
+        "E_deg": 138.64,
+        "dlam": 4.109,
+        "dbeta": 3.31,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 6.8,
+          "max_r_prograde": 2.74,
+          "r_bound_range": [
+            1.04,
+            2.74
+          ]
+        },
+        "obs_check": {
+          "n": 4,
+          "dts_min": [
+            8.6,
+            4.85,
+            4.73
+          ],
+          "mags": [
+            24.0,
+            23.9,
+            23.7,
+            23.9
+          ],
+          "mag_span": 0.3
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.154,
+          "e_min_prog_rgt15": 0.154,
+          "min_i_rgt15_e06": 7.0
+        }
+      },
+      {
+        "id": "K309_21905",
+        "idx": 21905,
+        "orig_trk": "M002536",
+        "n": 3,
+        "filt": "u",
+        "mag": 24.1,
+        "mjd_mid": 56866.216497,
+        "dt_min": 10.95,
+        "ra": 332.465583,
+        "dec": -33.39363,
+        "vx": 13.065,
+        "vy": -5.993,
+        "rate": 14.374,
+        "rms": 0.06,
+        "E_deg": 153.31,
+        "dlam": 10.515,
+        "dbeta": -10.474,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 7.2,
+          "max_r_prograde": 1.92,
+          "r_bound_range": [
+            1.06,
+            1.92
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            4.97,
+            5.98
+          ],
+          "mags": [
+            24.1,
+            24.2,
+            23.8
+          ],
+          "mag_span": 0.4
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.501,
+          "e_min_prog_rgt15": 0.501,
+          "min_i_rgt15_e06": 7.1
+        }
+      },
+      {
+        "id": "K309_23290",
+        "idx": 23290,
+        "orig_trk": "M002686",
+        "n": 3,
+        "filt": "r",
+        "mag": 22.1,
+        "mjd_mid": 56160.313788,
+        "dt_min": 20.23,
+        "ra": 346.136125,
+        "dec": -32.833287,
+        "vx": 4.085,
+        "vy": 9.85,
+        "rate": 10.663,
+        "rms": 0.05,
+        "E_deg": 154.79,
+        "dlam": 8.675,
+        "dbeta": 7.18,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 8.5,
+          "max_r_prograde": 1.81,
+          "r_bound_range": [
+            1.06,
+            1.81
+          ]
+        },
+        "obs_check": {
+          "n": 3,
+          "dts_min": [
+            13.48,
+            6.75
+          ],
+          "mags": [
+            22.1,
+            22.0,
+            22.3
+          ],
+          "mag_span": 0.3
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.583,
+          "e_min_prog_rgt15": 0.583,
+          "min_i_rgt15_e06": 8.5
+        }
+      },
+      {
+        "id": "K309_23433",
+        "idx": 23433,
+        "orig_trk": "M002702",
+        "n": 4,
+        "filt": "i",
+        "mag": 21.8,
+        "mjd_mid": 55837.10421,
+        "dt_min": 18.82,
+        "ra": 346.961823,
+        "dec": -31.841424,
+        "vx": 2.439,
+        "vy": -3.189,
+        "rate": 4.015,
+        "rms": 0.041,
+        "E_deg": 138.91,
+        "dlam": 0.936,
+        "dbeta": -3.923,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 9.5,
+          "max_r_prograde": 2.51,
+          "r_bound_range": [
+            1.04,
+            2.51
+          ]
+        },
+        "obs_check": {
+          "n": 4,
+          "dts_min": [
+            4.68,
+            9.4,
+            4.73
+          ],
+          "mags": [
+            21.8,
+            21.7,
+            22.3,
+            21.8
+          ],
+          "mag_span": 0.6
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": true,
+          "allows_nea": true,
+          "e_min_rgt15": 0.216,
+          "e_min_prog_rgt15": 0.216,
+          "min_i_rgt15_e06": 9.9
+        }
+      },
+      {
+        "id": "K309_23574",
+        "idx": 23574,
+        "orig_trk": "M002717",
+        "n": 4,
+        "filt": "u",
+        "mag": 22.85,
+        "mjd_mid": 55809.311658,
+        "dt_min": 14.63,
+        "ra": 349.692563,
+        "dec": -32.51541,
+        "vx": 8.096,
+        "vy": 7.267,
+        "rate": 10.879,
+        "rms": 0.175,
+        "E_deg": 153.84,
+        "dlam": 11.592,
+        "dbeta": 3.031,
+        "admissible": {
+          "allows_nea": true,
+          "allows_prograde_rgt15": true,
+          "allows_retro_rgt15": false,
+          "min_i_rgt15": 9.1,
+          "max_r_prograde": 1.77,
+          "r_bound_range": [
+            1.05,
+            1.77
+          ]
+        },
+        "obs_check": {
+          "n": 4,
+          "dts_min": [
+            4.92,
+            4.82,
+            4.9
+          ],
+          "mags": [
+            23.1,
+            22.9,
+            22.4,
+            22.8
+          ],
+          "mag_span": 0.7
+        },
+        "mpc_match": null,
+        "exact_admissible": {
+          "allows_normal_mba": false,
+          "allows_nea": true,
+          "e_min_rgt15": 0.642,
+          "e_min_prog_rgt15": 0.642,
+          "min_i_rgt15_e06": null
+        }
+      }
+    ]
+  }
+}

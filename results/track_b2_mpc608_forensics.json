@@ -1,0 +1,1561 @@
+{
+  "campaign": "horizon1_mpc309_mine",
+  "track": "Track B2 \u2014 MPC 608 Forensic Sleuth",
+  "primary_target": "MPC 608 (Haleakala-AMOS) 2004-04-21 unresolved daytime/below-horizon cluster + full 2,726-line MPC 608 ITF forensic audit",
+  "diagnosis_primary": {
+    "status": "CRACKED_AND_HORIZONS_VERIFIED",
+    "mechanism": "EXACT +3.000-hour (+10,800 s, +0.125 d) forward timestamp error (invert via t_true = t_obs - 3.000h) at physical station 608 Haleakala-AMOS. Physically matches a PDT (UTC-7, active since 2004-04-04) vs HST (UTC-10) timezone conversion bug: (UTC - 7h) + 10h = UTC + 3h. Plus ~33s residual (consistent with half-exposure start/end vs midpoint timestamping on ~60s exposures) and ~0.3\" USNO-B1.0/catalog 'c' astrometric bias.",
+    "why_two_body_propagation_missed_it": "Unperturbed 2-body Keplerian propagation from the 2026 MPCORB epoch (K2669) back 22 years to 2004 suffers 0.2-3.7 deg planetary perturbation drift (e.g., (381) Myrrha drifts 3.73 deg!), completely washing out the -12..+12h shift peak. 4th-order RK4 N-body propagation immediately recovers a razor-sharp peak at -3.0h (44/51 -> 49/51 physical tracklets vs 0/51 at 0.0h).",
+    "exact_scope_of_minus_3h_bug": {
+      "affected_dates": [
+        "2004-04-21"
+      ],
+      "n_dates": 1,
+      "n_obs": 153,
+      "n_mpc_tracklet_ids": 48,
+      "n_physical_tracklets": 51,
+      "note_tracklet_id_collisions": "Three MPC tracklet IDs (06F3NB, 06F4GO, 06F4GP) each contain 2 distinct asteroids in different fields (6 obs each), yielding 51 distinct physical tracklets across 48 IDs; all 6 collided objects verify independently at -3.000h on JPL Horizons.",
+      "tracklet_prefix": "06E* (9 obs, early) and 06F* (144 obs, late); unique to 2004-04-21 among all 312 dates of MPC 608 (adjacent dates 2004-04-08 and 2004-04-25 use normal chronological Y* prefixes: YHNPYM, YNS6XW)."
+    },
+    "geometry_before_vs_after_minus_3h": {
+      "n_obs": 153,
+      "n_mpc_tracklet_ids": 48,
+      "collided_tracklet_ids": [
+        "06F3NB",
+        "06F4GO",
+        "06F4GP"
+      ],
+      "n_physical_tracklets": 51,
+      "raw_utc_frac_range": [
+        0.37442,
+        0.75429
+      ],
+      "corrected_utc_frac_range": [
+        0.24942,
+        0.62929
+      ],
+      "raw_geometry": {
+        "sun_alt_deg_range": [
+          -55.53,
+          28.04
+        ],
+        "tgt_alt_deg_range": [
+          -10.15,
+          74.01
+        ],
+        "n_sun_gt_0": 140,
+        "n_sun_gt_m6": 144,
+        "n_sun_gt_m12": 144,
+        "n_tgt_lt_0": 60,
+        "n_tgt_lt_10": 144
+      },
+      "corrected_minus_3h_geometry": {
+        "sun_alt_deg_range": [
+          -39.29,
+          -13.24
+        ],
+        "tgt_alt_deg_range": [
+          27.92,
+          51.06
+        ],
+        "n_sun_gt_0": 0,
+        "n_sun_gt_m6": 0,
+        "n_sun_gt_m12": 0,
+        "n_tgt_lt_0": 0,
+        "n_tgt_lt_10": 0
+      }
+    },
+    "rk4_shift_scan_minus12h_to_plus12h": [
+      [
+        -12.0,
+        0
+      ],
+      [
+        -11.5,
+        0
+      ],
+      [
+        -11.0,
+        1
+      ],
+      [
+        -10.5,
+        1
+      ],
+      [
+        -10.0,
+        1
+      ],
+      [
+        -9.5,
+        1
+      ],
+      [
+        -9.0,
+        1
+      ],
+      [
+        -8.5,
+        0
+      ],
+      [
+        -8.0,
+        0
+      ],
+      [
+        -7.5,
+        0
+      ],
+      [
+        -7.0,
+        0
+      ],
+      [
+        -6.5,
+        2
+      ],
+      [
+        -6.0,
+        2
+      ],
+      [
+        -5.5,
+        2
+      ],
+      [
+        -5.0,
+        1
+      ],
+      [
+        -4.5,
+        5
+      ],
+      [
+        -4.0,
+        23
+      ],
+      [
+        -3.5,
+        44
+      ],
+      [
+        -3.0,
+        43
+      ],
+      [
+        -2.5,
+        36
+      ],
+      [
+        -2.0,
+        10
+      ],
+      [
+        -1.5,
+        0
+      ],
+      [
+        -1.0,
+        0
+      ],
+      [
+        -0.5,
+        0
+      ],
+      [
+        0.0,
+        0
+      ],
+      [
+        0.5,
+        0
+      ],
+      [
+        1.0,
+        0
+      ],
+      [
+        1.5,
+        0
+      ],
+      [
+        2.0,
+        0
+      ],
+      [
+        2.5,
+        0
+      ],
+      [
+        3.0,
+        0
+      ],
+      [
+        3.5,
+        0
+      ],
+      [
+        4.0,
+        0
+      ],
+      [
+        4.5,
+        0
+      ],
+      [
+        5.0,
+        0
+      ],
+      [
+        5.5,
+        0
+      ],
+      [
+        6.0,
+        0
+      ],
+      [
+        6.5,
+        0
+      ],
+      [
+        7.0,
+        0
+      ],
+      [
+        7.5,
+        0
+      ],
+      [
+        8.0,
+        0
+      ],
+      [
+        8.5,
+        0
+      ],
+      [
+        9.0,
+        0
+      ],
+      [
+        9.5,
+        0
+      ],
+      [
+        10.0,
+        0
+      ],
+      [
+        10.5,
+        0
+      ],
+      [
+        11.0,
+        0
+      ],
+      [
+        11.5,
+        0
+      ],
+      [
+        12.0,
+        0
+      ]
+    ],
+    "horizons_verification_608": {
+      "api": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "center": "608@399",
+      "verified_physical_tracklets": 49,
+      "total_physical_tracklets": 51,
+      "verified_obs": 147,
+      "total_obs": 153,
+      "verified_fraction_pct": 96.08,
+      "rms1d_exact_minus_3h_arcsec": 0.597,
+      "rms1d_raw_kfc_0h_arcsec": 72.82,
+      "rms_improvement_factor": 122.0,
+      "one_param_dt_fit_sec": -10844.25,
+      "rms1d_one_param_dt_arcsec": 0.515,
+      "three_param_ols": {
+        "c_ra_arcsec": 0.252,
+        "c_dec_arcsec": 0.346,
+        "dt_sec": -10833.11,
+        "rms1d_arcsec": 0.424
+      },
+      "early_subcluster_0374_0403": {
+        "n_tracklets": 3,
+        "n_obs": 9,
+        "rms1d_minus_3h_arcsec": 0.459,
+        "rms1d_raw_kfc_arcsec": 72.19,
+        "anchor": "06EW2K (mag 12.0-12.2) = (381) Myrrha"
+      },
+      "late_subcluster_0667_0754": {
+        "n_tracklets": 46,
+        "n_obs": 138,
+        "rms1d_minus_3h_arcsec": 0.605,
+        "rms1d_raw_kfc_arcsec": 72.86,
+        "anchors": [
+          "06F3IT (mag 14.3) = (1196) Sheba",
+          "06F4GO_2 (mag 15.0) = (1593) Fagnes",
+          "06F4DH (mag 15.3) = (1361) Leuschneria",
+          "06F3NB_1 (Mars-crosser) = (118162) 1951 SX"
+        ]
+      },
+      "station_parallax_test_10_tracklets": {
+        "608@399": {
+          "rms1d_3h": 0.56085574895897,
+          "rms1d_opt_dt": 0.4352864536294609,
+          "opt_dt_sec": -10846.48640764245,
+          "rms1d_ols": 0.31723856021211944,
+          "mean_dra": 0.5679810102943303,
+          "mean_ddec": 0.07333333333344072,
+          "mc_118162": [
+            0.94,
+            -0.33
+          ],
+          "mc_1593": [
+            0.45,
+            0.03
+          ]
+        },
+        "566@399": {
+          "rms1d_3h": 0.56085574895897,
+          "rms1d_opt_dt": 0.4352864546234696,
+          "opt_dt_sec": -10846.48641168532,
+          "rms1d_ols": 0.3172385324026972,
+          "mean_dra": 0.5679810102943303,
+          "mean_ddec": 0.07333333333344072,
+          "mc_118162": [
+            0.94,
+            -0.33
+          ],
+          "mc_1593": [
+            0.45,
+            0.03
+          ]
+        },
+        "644@399": {
+          "rms1d_3h": 1.9429924624666408,
+          "rms1d_opt_dt": 1.889055165208767,
+          "opt_dt_sec": -10860.38838715913,
+          "rms1d_ols": 0.8221752131698872,
+          "mean_dra": 2.1849725493679744,
+          "mean_ddec": 1.116666666667134,
+          "mc_118162": [
+            1.98,
+            1.47
+          ],
+          "mc_1593": [
+            2.35,
+            1.8
+          ]
+        },
+        "704@399": {
+          "rms1d_3h": 2.1680983644177196,
+          "rms1d_opt_dt": 2.1137519843424144,
+          "opt_dt_sec": -10864.257545841192,
+          "rms1d_ols": 1.0200682930876495,
+          "mean_dra": 2.3865720989952033,
+          "mean_ddec": 1.1366666666677716,
+          "mc_118162": [
+            1.93,
+            1.6
+          ],
+          "mc_1593": [
+            2.4,
+            1.9
+          ]
+        },
+        "500@399": {
+          "rms1d_3h": 2.762401351645968,
+          "rms1d_opt_dt": 2.7611110916462978,
+          "opt_dt_sec": -10811.262984488965,
+          "rms1d_ols": 2.097640160742044,
+          "mean_dra": -1.3313592380743977,
+          "mean_ddec": -2.1333333333333204,
+          "mc_118162": [
+            -3.47,
+            -2.07
+          ],
+          "mc_1593": [
+            -4.5,
+            -2.7
+          ]
+        }
+      },
+      "unmatched_2_tracklets": [
+        {
+          "trk": "06F492",
+          "n_obs": 3,
+          "day_f_mid": 21.71162,
+          "ra_deg": 209.90192,
+          "dec_deg": 15.746,
+          "mag": 16.4,
+          "vra_arcsec_d": -698.2,
+          "vdec_arcsec_d": 110.5,
+          "note": "Real moving MBA-rate object (not static star/artifact); absent from K2669 H<=18.0 MPCORB patch (likely unnumbered/comet/non-standard epoch or higher H)."
+        },
+        {
+          "trk": "06F4C9",
+          "n_obs": 3,
+          "day_f_mid": 21.71505,
+          "ra_deg": 211.87558,
+          "dec_deg": 5.79875,
+          "mag": 17.9,
+          "vra_arcsec_d": -716.5,
+          "vdec_arcsec_d": 267.8,
+          "note": "Real moving MBA-rate object (not static star/artifact); absent from K2669 H<=18.0 MPCORB patch (likely unnumbered/comet/non-standard epoch or higher H)."
+        }
+      ],
+      "per_tracklet_horizons_receipts": [
+        {
+          "trk": "06EVXD",
+          "asteroid": "(31173) 1997 XF1",
+          "num": "31173",
+          "n_obs": 3,
+          "day_f_mid": 21.38548,
+          "mag": 18.7,
+          "mean_dra_minus3h": 0.366,
+          "mean_ddec_minus3h": -0.3,
+          "rms1d_minus3h": 0.406,
+          "rms1d_raw_kfc": 84.8,
+          "best_dt_sec": -10829.4
+        },
+        {
+          "trk": "06EVXE",
+          "asteroid": "(20231) 1997 YK",
+          "num": "20231",
+          "n_obs": 3,
+          "day_f_mid": 21.38603,
+          "mag": 18.4,
+          "mean_dra_minus3h": 0.278,
+          "mean_ddec_minus3h": -0.567,
+          "rms1d_minus3h": 0.522,
+          "rms1d_raw_kfc": 67.15,
+          "best_dt_sec": -10869.9
+        },
+        {
+          "trk": "06EW2K",
+          "asteroid": "(381) Myrrha",
+          "num": "381",
+          "n_obs": 3,
+          "day_f_mid": 21.39158,
+          "mag": 12.2,
+          "mean_dra_minus3h": 0.347,
+          "mean_ddec_minus3h": 0.467,
+          "rms1d_minus3h": 0.44,
+          "rms1d_raw_kfc": 62.71,
+          "best_dt_sec": -10819.5
+        },
+        {
+          "trk": "06F3F0",
+          "asteroid": "(450284) 2004 FF30",
+          "num": "450284",
+          "n_obs": 3,
+          "day_f_mid": 21.67816,
+          "mag": 18.5,
+          "mean_dra_minus3h": 0.608,
+          "mean_ddec_minus3h": 0.767,
+          "rms1d_minus3h": 0.741,
+          "rms1d_raw_kfc": 68.2,
+          "best_dt_sec": -10880.7
+        },
+        {
+          "trk": "06F3G9",
+          "asteroid": "(79321) 1996 JV4",
+          "num": "79321",
+          "n_obs": 3,
+          "day_f_mid": 21.67996,
+          "mag": 19.3,
+          "mean_dra_minus3h": 0.447,
+          "mean_ddec_minus3h": -0.333,
+          "rms1d_minus3h": 0.447,
+          "rms1d_raw_kfc": 75.27,
+          "best_dt_sec": -10849.3
+        },
+        {
+          "trk": "06F3GA",
+          "asteroid": "(144750) 2004 GN87",
+          "num": "144750",
+          "n_obs": 3,
+          "day_f_mid": 21.67996,
+          "mag": 19.2,
+          "mean_dra_minus3h": 0.397,
+          "mean_ddec_minus3h": 0.033,
+          "rms1d_minus3h": 0.375,
+          "rms1d_raw_kfc": 65.88,
+          "best_dt_sec": -10843.8
+        },
+        {
+          "trk": "06F3GW",
+          "asteroid": "(209483) 2004 HT37",
+          "num": "209483",
+          "n_obs": 3,
+          "day_f_mid": 21.68049,
+          "mag": 19.3,
+          "mean_dra_minus3h": 0.643,
+          "mean_ddec_minus3h": 0.0,
+          "rms1d_minus3h": 0.629,
+          "rms1d_raw_kfc": 67.2,
+          "best_dt_sec": -10858.7
+        },
+        {
+          "trk": "06F3HK",
+          "asteroid": "(139731) 2001 QP254",
+          "num": "139731",
+          "n_obs": 3,
+          "day_f_mid": 21.68102,
+          "mag": 19.3,
+          "mean_dra_minus3h": 0.395,
+          "mean_ddec_minus3h": 0.133,
+          "rms1d_minus3h": 0.522,
+          "rms1d_raw_kfc": 67.82,
+          "best_dt_sec": -10838.0
+        },
+        {
+          "trk": "06F3HJ",
+          "asteroid": "(27435) 2000 FZ35",
+          "num": "27435",
+          "n_obs": 3,
+          "day_f_mid": 21.68155,
+          "mag": 17.1,
+          "mean_dra_minus3h": 0.639,
+          "mean_ddec_minus3h": 0.633,
+          "rms1d_minus3h": 0.642,
+          "rms1d_raw_kfc": 76.31,
+          "best_dt_sec": -10856.5
+        },
+        {
+          "trk": "06F3I6",
+          "asteroid": "(54140) 2000 HB37",
+          "num": "54140",
+          "n_obs": 3,
+          "day_f_mid": 21.68209,
+          "mag": 18.1,
+          "mean_dra_minus3h": 0.682,
+          "mean_ddec_minus3h": -0.233,
+          "rms1d_minus3h": 0.533,
+          "rms1d_raw_kfc": 70.31,
+          "best_dt_sec": -10878.0
+        },
+        {
+          "trk": "06F3I7",
+          "asteroid": "(64170) 2001 TH56",
+          "num": "64170",
+          "n_obs": 3,
+          "day_f_mid": 21.68209,
+          "mag": 18.7,
+          "mean_dra_minus3h": 0.729,
+          "mean_ddec_minus3h": 0.6,
+          "rms1d_minus3h": 0.785,
+          "rms1d_raw_kfc": 68.53,
+          "best_dt_sec": -10858.6
+        },
+        {
+          "trk": "06F3IT",
+          "asteroid": "(1196) Sheba",
+          "num": "1196",
+          "n_obs": 3,
+          "day_f_mid": 21.68263,
+          "mag": 14.3,
+          "mean_dra_minus3h": 0.725,
+          "mean_ddec_minus3h": 0.233,
+          "rms1d_minus3h": 0.558,
+          "rms1d_raw_kfc": 70.32,
+          "best_dt_sec": -10871.9
+        },
+        {
+          "trk": "06F3IU",
+          "asteroid": "(116950) 2004 GL75",
+          "num": "116950",
+          "n_obs": 3,
+          "day_f_mid": 21.68263,
+          "mag": 18.2,
+          "mean_dra_minus3h": 0.242,
+          "mean_ddec_minus3h": 0.367,
+          "rms1d_minus3h": 0.326,
+          "rms1d_raw_kfc": 65.35,
+          "best_dt_sec": -10818.2
+        },
+        {
+          "trk": "06F3IV",
+          "asteroid": "(178648) 2000 KQ54",
+          "num": "178648",
+          "n_obs": 3,
+          "day_f_mid": 21.68263,
+          "mag": 18.8,
+          "mean_dra_minus3h": 0.338,
+          "mean_ddec_minus3h": -0.033,
+          "rms1d_minus3h": 0.573,
+          "rms1d_raw_kfc": 68.79,
+          "best_dt_sec": -10836.1
+        },
+        {
+          "trk": "06F3MO",
+          "asteroid": "(56266) 1999 JJ97",
+          "num": "56266",
+          "n_obs": 3,
+          "day_f_mid": 21.68657,
+          "mag": 18.5,
+          "mean_dra_minus3h": 0.0,
+          "mean_ddec_minus3h": 0.9,
+          "rms1d_minus3h": 0.678,
+          "rms1d_raw_kfc": 64.21,
+          "best_dt_sec": -10762.5
+        },
+        {
+          "trk": "06F3MP",
+          "asteroid": "(6042) Cheshirecat",
+          "num": "6042",
+          "n_obs": 3,
+          "day_f_mid": 21.68657,
+          "mag": 18.9,
+          "mean_dra_minus3h": 0.546,
+          "mean_ddec_minus3h": 0.633,
+          "rms1d_minus3h": 0.67,
+          "rms1d_raw_kfc": 60.01,
+          "best_dt_sec": -10846.3
+        },
+        {
+          "trk": "06F3MQ",
+          "asteroid": "(177887) 2005 QC141",
+          "num": "177887",
+          "n_obs": 3,
+          "day_f_mid": 21.68657,
+          "mag": 19.5,
+          "mean_dra_minus3h": 0.497,
+          "mean_ddec_minus3h": 0.7,
+          "rms1d_minus3h": 0.62,
+          "rms1d_raw_kfc": 73.61,
+          "best_dt_sec": -10806.1
+        },
+        {
+          "trk": "06F3MR",
+          "asteroid": "(16060) Dahliadry",
+          "num": "16060",
+          "n_obs": 3,
+          "day_f_mid": 21.68657,
+          "mag": 17.2,
+          "mean_dra_minus3h": 0.298,
+          "mean_ddec_minus3h": 0.3,
+          "rms1d_minus3h": 0.339,
+          "rms1d_raw_kfc": 66.46,
+          "best_dt_sec": -10823.6
+        },
+        {
+          "trk": "06F3NB_1",
+          "asteroid": "(118162) 1951 SX",
+          "num": "118162",
+          "n_obs": 3,
+          "day_f_mid": 21.68712,
+          "mag": 19.3,
+          "mean_dra_minus3h": 0.941,
+          "mean_ddec_minus3h": -0.333,
+          "rms1d_minus3h": 0.763,
+          "rms1d_raw_kfc": 146.25,
+          "best_dt_sec": -10844.5
+        },
+        {
+          "trk": "06F3NA",
+          "asteroid": "(81753) 2000 JZ57",
+          "num": "81753",
+          "n_obs": 3,
+          "day_f_mid": 21.68766,
+          "mag": 16.8,
+          "mean_dra_minus3h": 0.443,
+          "mean_ddec_minus3h": 0.133,
+          "rms1d_minus3h": 0.359,
+          "rms1d_raw_kfc": 81.91,
+          "best_dt_sec": -10841.9
+        },
+        {
+          "trk": "06F3NB_2",
+          "asteroid": "(142961) 2002 VQ79",
+          "num": "142961",
+          "n_obs": 3,
+          "day_f_mid": 21.68766,
+          "mag": 17.1,
+          "mean_dra_minus3h": 0.345,
+          "mean_ddec_minus3h": 0.233,
+          "rms1d_minus3h": 0.311,
+          "rms1d_raw_kfc": 85.54,
+          "best_dt_sec": -10834.5
+        },
+        {
+          "trk": "06F3NF",
+          "asteroid": "(29311) Lesire",
+          "num": "29311",
+          "n_obs": 3,
+          "day_f_mid": 21.68766,
+          "mag": 16.6,
+          "mean_dra_minus3h": 0.593,
+          "mean_ddec_minus3h": 0.133,
+          "rms1d_minus3h": 0.461,
+          "rms1d_raw_kfc": 70.62,
+          "best_dt_sec": -10852.8
+        },
+        {
+          "trk": "06F48D",
+          "asteroid": "(81563) 2000 HO30",
+          "num": "81563",
+          "n_obs": 3,
+          "day_f_mid": 21.71039,
+          "mag": 18.3,
+          "mean_dra_minus3h": 0.535,
+          "mean_ddec_minus3h": 0.033,
+          "rms1d_minus3h": 0.481,
+          "rms1d_raw_kfc": 76.44,
+          "best_dt_sec": -10852.0
+        },
+        {
+          "trk": "06F48E",
+          "asteroid": "(81836) 2000 KX47",
+          "num": "81836",
+          "n_obs": 3,
+          "day_f_mid": 21.71039,
+          "mag": 17.9,
+          "mean_dra_minus3h": 0.487,
+          "mean_ddec_minus3h": 0.2,
+          "rms1d_minus3h": 0.456,
+          "rms1d_raw_kfc": 70.59,
+          "best_dt_sec": -10843.8
+        },
+        {
+          "trk": "06F490",
+          "asteroid": "(81141) 2000 EP137",
+          "num": "81141",
+          "n_obs": 3,
+          "day_f_mid": 21.71093,
+          "mag": 17.6,
+          "mean_dra_minus3h": 0.485,
+          "mean_ddec_minus3h": 0.233,
+          "rms1d_minus3h": 0.49,
+          "rms1d_raw_kfc": 72.79,
+          "best_dt_sec": -10835.0
+        },
+        {
+          "trk": "06F491",
+          "asteroid": "(166882) 2002 XA90",
+          "num": "166882",
+          "n_obs": 3,
+          "day_f_mid": 21.71093,
+          "mag": 18.0,
+          "mean_dra_minus3h": 0.824,
+          "mean_ddec_minus3h": 0.367,
+          "rms1d_minus3h": 0.669,
+          "rms1d_raw_kfc": 61.93,
+          "best_dt_sec": -10886.3
+        },
+        {
+          "trk": "06F4AB",
+          "asteroid": "(318094) 2004 GP77",
+          "num": "318094",
+          "n_obs": 3,
+          "day_f_mid": 21.71252,
+          "mag": 18.8,
+          "mean_dra_minus3h": 1.327,
+          "mean_ddec_minus3h": -0.267,
+          "rms1d_minus3h": 1.125,
+          "rms1d_raw_kfc": 68.18,
+          "best_dt_sec": -10950.2
+        },
+        {
+          "trk": "06F4BN",
+          "asteroid": "(82599) 2001 OP95",
+          "num": "82599",
+          "n_obs": 3,
+          "day_f_mid": 21.71414,
+          "mag": 18.8,
+          "mean_dra_minus3h": 0.321,
+          "mean_ddec_minus3h": -0.4,
+          "rms1d_minus3h": 0.587,
+          "rms1d_raw_kfc": 73.08,
+          "best_dt_sec": -10838.2
+        },
+        {
+          "trk": "06F4CU",
+          "asteroid": "(151660) 2002 YC6",
+          "num": "151660",
+          "n_obs": 3,
+          "day_f_mid": 21.71543,
+          "mag": 18.4,
+          "mean_dra_minus3h": 0.346,
+          "mean_ddec_minus3h": -0.1,
+          "rms1d_minus3h": 0.408,
+          "rms1d_raw_kfc": 74.28,
+          "best_dt_sec": -10835.7
+        },
+        {
+          "trk": "06F4DH",
+          "asteroid": "(1361) Leuschneria",
+          "num": "1361",
+          "n_obs": 3,
+          "day_f_mid": 21.71597,
+          "mag": 15.3,
+          "mean_dra_minus3h": 0.739,
+          "mean_ddec_minus3h": 0.033,
+          "rms1d_minus3h": 0.56,
+          "rms1d_raw_kfc": 67.88,
+          "best_dt_sec": -10865.7
+        },
+        {
+          "trk": "06F4DJ",
+          "asteroid": "(29392) 1996 MN1",
+          "num": "29392",
+          "n_obs": 3,
+          "day_f_mid": 21.71597,
+          "mag": 17.2,
+          "mean_dra_minus3h": 0.345,
+          "mean_ddec_minus3h": 0.133,
+          "rms1d_minus3h": 0.292,
+          "rms1d_raw_kfc": 76.48,
+          "best_dt_sec": -10831.7
+        },
+        {
+          "trk": "06F4DK",
+          "asteroid": "(174361) Rickwhite",
+          "num": "174361",
+          "n_obs": 3,
+          "day_f_mid": 21.71597,
+          "mag": 18.4,
+          "mean_dra_minus3h": 0.344,
+          "mean_ddec_minus3h": 0.333,
+          "rms1d_minus3h": 0.498,
+          "rms1d_raw_kfc": 71.42,
+          "best_dt_sec": -10829.3
+        },
+        {
+          "trk": "06F4DL",
+          "asteroid": "(23170) 2000 GZ178",
+          "num": "23170",
+          "n_obs": 3,
+          "day_f_mid": 21.71597,
+          "mag": 18.2,
+          "mean_dra_minus3h": 0.592,
+          "mean_ddec_minus3h": 0.767,
+          "rms1d_minus3h": 0.715,
+          "rms1d_raw_kfc": 72.92,
+          "best_dt_sec": -10826.0
+        },
+        {
+          "trk": "06F4E6",
+          "asteroid": "(28803) Roe",
+          "num": "28803",
+          "n_obs": 3,
+          "day_f_mid": 21.71704,
+          "mag": 18.7,
+          "mean_dra_minus3h": 0.633,
+          "mean_ddec_minus3h": 0.1,
+          "rms1d_minus3h": 0.508,
+          "rms1d_raw_kfc": 71.79,
+          "best_dt_sec": -10861.4
+        },
+        {
+          "trk": "06F4FE",
+          "asteroid": "(57813) 2001 WZ21",
+          "num": "57813",
+          "n_obs": 3,
+          "day_f_mid": 21.71796,
+          "mag": 18.7,
+          "mean_dra_minus3h": 0.599,
+          "mean_ddec_minus3h": 0.8,
+          "rms1d_minus3h": 0.758,
+          "rms1d_raw_kfc": 60.72,
+          "best_dt_sec": -10845.7
+        },
+        {
+          "trk": "06F4FI",
+          "asteroid": "(104765) 2000 HN23",
+          "num": "104765",
+          "n_obs": 3,
+          "day_f_mid": 21.71796,
+          "mag": 18.9,
+          "mean_dra_minus3h": 0.849,
+          "mean_ddec_minus3h": 0.9,
+          "rms1d_minus3h": 0.909,
+          "rms1d_raw_kfc": 69.3,
+          "best_dt_sec": -10836.9
+        },
+        {
+          "trk": "06F4GP_1",
+          "asteroid": "(53252) Sardegna",
+          "num": "53252",
+          "n_obs": 3,
+          "day_f_mid": 21.71904,
+          "mag": 17.8,
+          "mean_dra_minus3h": 0.25,
+          "mean_ddec_minus3h": 0.3,
+          "rms1d_minus3h": 0.444,
+          "rms1d_raw_kfc": 61.75,
+          "best_dt_sec": -10809.1
+        },
+        {
+          "trk": "06F4GO_1",
+          "asteroid": "(154666) 2004 FQ81",
+          "num": "154666",
+          "n_obs": 3,
+          "day_f_mid": 21.71904,
+          "mag": 18.1,
+          "mean_dra_minus3h": 0.5,
+          "mean_ddec_minus3h": 0.233,
+          "rms1d_minus3h": 0.412,
+          "rms1d_raw_kfc": 63.11,
+          "best_dt_sec": -10842.4
+        },
+        {
+          "trk": "06F4GP_2",
+          "asteroid": "(53008) 1998 VY5",
+          "num": "53008",
+          "n_obs": 3,
+          "day_f_mid": 21.71958,
+          "mag": 17.9,
+          "mean_dra_minus3h": 0.55,
+          "mean_ddec_minus3h": 0.2,
+          "rms1d_minus3h": 0.441,
+          "rms1d_raw_kfc": 72.75,
+          "best_dt_sec": -10848.2
+        },
+        {
+          "trk": "06F4GQ",
+          "asteroid": "(36307) 2000 JY65",
+          "num": "36307",
+          "n_obs": 3,
+          "day_f_mid": 21.71958,
+          "mag": 18.1,
+          "mean_dra_minus3h": 0.75,
+          "mean_ddec_minus3h": 0.0,
+          "rms1d_minus3h": 0.595,
+          "rms1d_raw_kfc": 69.35,
+          "best_dt_sec": -10878.3
+        },
+        {
+          "trk": "06F4GU",
+          "asteroid": "(84870) 2003 BB24",
+          "num": "84870",
+          "n_obs": 3,
+          "day_f_mid": 21.71958,
+          "mag": 18.0,
+          "mean_dra_minus3h": 0.6,
+          "mean_ddec_minus3h": 0.633,
+          "rms1d_minus3h": 0.641,
+          "rms1d_raw_kfc": 68.62,
+          "best_dt_sec": -10796.2
+        },
+        {
+          "trk": "06F4GV",
+          "asteroid": "(66214) 1999 CO36",
+          "num": "66214",
+          "n_obs": 3,
+          "day_f_mid": 21.71958,
+          "mag": 18.4,
+          "mean_dra_minus3h": 0.3,
+          "mean_ddec_minus3h": 1.033,
+          "rms1d_minus3h": 0.839,
+          "rms1d_raw_kfc": 67.94,
+          "best_dt_sec": -10793.0
+        },
+        {
+          "trk": "06F4GO_2",
+          "asteroid": "(1593) Fagnes",
+          "num": "1593",
+          "n_obs": 3,
+          "day_f_mid": 21.71958,
+          "mag": 15.0,
+          "mean_dra_minus3h": 0.45,
+          "mean_ddec_minus3h": 0.033,
+          "rms1d_minus3h": 0.342,
+          "rms1d_raw_kfc": 75.73,
+          "best_dt_sec": -10837.0
+        },
+        {
+          "trk": "06F4HF",
+          "asteroid": "(53045) 1998 WS22",
+          "num": "53045",
+          "n_obs": 3,
+          "day_f_mid": 21.72029,
+          "mag": 17.4,
+          "mean_dra_minus3h": 0.49,
+          "mean_ddec_minus3h": 0.467,
+          "rms1d_minus3h": 0.519,
+          "rms1d_raw_kfc": 64.72,
+          "best_dt_sec": -10849.2
+        },
+        {
+          "trk": "06F4HB",
+          "asteroid": "(53563) 2000 CJ29",
+          "num": "53563",
+          "n_obs": 3,
+          "day_f_mid": 21.72029,
+          "mag": 19.3,
+          "mean_dra_minus3h": 0.785,
+          "mean_ddec_minus3h": 0.7,
+          "rms1d_minus3h": 0.816,
+          "rms1d_raw_kfc": 74.48,
+          "best_dt_sec": -10846.4
+        },
+        {
+          "trk": "06F51V",
+          "asteroid": "(85644) 1998 OH10",
+          "num": "85644",
+          "n_obs": 3,
+          "day_f_mid": 21.74225,
+          "mag": 18.4,
+          "mean_dra_minus3h": 0.691,
+          "mean_ddec_minus3h": 0.6,
+          "rms1d_minus3h": 0.815,
+          "rms1d_raw_kfc": 73.95,
+          "best_dt_sec": -10841.1
+        },
+        {
+          "trk": "06F52N",
+          "asteroid": "(60402) 2000 BL27",
+          "num": "60402",
+          "n_obs": 3,
+          "day_f_mid": 21.74279,
+          "mag": 18.5,
+          "mean_dra_minus3h": 0.148,
+          "mean_ddec_minus3h": -0.533,
+          "rms1d_minus3h": 0.637,
+          "rms1d_raw_kfc": 69.65,
+          "best_dt_sec": -10837.9
+        },
+        {
+          "trk": "06F52E",
+          "asteroid": "(53704) 2000 DN101",
+          "num": "53704",
+          "n_obs": 3,
+          "day_f_mid": 21.74332,
+          "mag": 19.0,
+          "mean_dra_minus3h": 0.746,
+          "mean_ddec_minus3h": 0.3,
+          "rms1d_minus3h": 0.695,
+          "rms1d_raw_kfc": 69.93,
+          "best_dt_sec": -10864.9
+        },
+        {
+          "trk": "06F52I",
+          "asteroid": "(27348) Mink",
+          "num": "27348",
+          "n_obs": 3,
+          "day_f_mid": 21.74332,
+          "mag": 18.2,
+          "mean_dra_minus3h": 0.844,
+          "mean_ddec_minus3h": 0.267,
+          "rms1d_minus3h": 0.64,
+          "rms1d_raw_kfc": 71.81,
+          "best_dt_sec": -10872.8
+        }
+      ]
+    }
+  },
+  "full_mpc608_itf_audit": {
+    "overview": {
+      "total_obs": 2726,
+      "total_dates": 312,
+      "date_span": [
+        "1995-12-02",
+        "2006-09-28"
+      ],
+      "total_date_tracklet_ids": 932,
+      "raw_daytime_sun_gt_0_total": 140,
+      "raw_daytime_sun_gt_m6_total": 144,
+      "raw_twilight_sun_gt_m12_total": 145,
+      "raw_below_horizon_total": 69,
+      "fraction_of_all_608_daytime_in_20040421": "140/140 (100.0%)",
+      "fraction_of_all_608_sun_gt_m6_in_20040421": "144/144 (100.0%)"
+    },
+    "bonus_coordinate_corruption_clusters": {
+      "summary": "Full audit of all 2,726 MPC 608 ITF lines (312 dates) proves 2004-04-21 is the ONLY -3h clock-shifted night, AND uncovers 6 additional systematic WCS/RA-Dec coordinate-offset nights totaling 789 obs (263 tracklets) \u2014 bringing total identified systematic corruption in MPC 608 ITF to 942 / 2,726 obs (34.6%).",
+      "cluster_1_2003_08_09": {
+        "date": "2003-08-09",
+        "n_obs": 657,
+        "n_tracklets": 219,
+        "affected_cat_c_obs": 651,
+        "affected_cat_c_tracklets": 217,
+        "share_of_entire_608_itf_pct": 24.1,
+        "mechanism": "Pure sky-coordinate WCS corruption (zero time error: intra-tracklet O-C across 30 min constant to ~0.1\", and adjacent asteroids in same frame match to ~0.2\"). Offset is dRA \u2248 +80..+88s (+0.33..+0.37 deg, ~+20 arcmin) plus ~0.5 deg per-frame field rotation and uncorrected atmospheric refraction.",
+        "rk4_matched_tracklets": "188/219 (vs 0/219 at zero offset)",
+        "horizons_20_tracklets_raw_1d_rms_arcsec": 851.73,
+        "horizons_20_mean_dra_s": 82.86,
+        "horizons_20_std_dra_s": 2.53,
+        "horizons_20_mean_ddec_arcsec": -23.53,
+        "horizons_20_std_ddec_arcsec": 10.98,
+        "horizons_sample_receipts": [
+          {
+            "trk": "W0PQ5B",
+            "num": "20835",
+            "name": "(20835) Eliseadcock",
+            "day_f": 9.26382,
+            "jd": 2452860.76382,
+            "ra": 240.11145833333333,
+            "dec": -19.80863888888889,
+            "az": 202.445793,
+            "el": 46.481216,
+            "dra_deg": 0.33650000000002933,
+            "dra_s": 80.76000000000704,
+            "dra_as": 1139.7210796260342,
+            "ddec_as": -37.39999999999242,
+            "vx": 23.23206,
+            "vy": -9.37294
+          },
+          {
+            "trk": "W0PRNO",
+            "num": "5956",
+            "name": "(5956) d'Alembert",
+            "day_f": 9.26704,
+            "jd": 2452860.76704,
+            "ra": 239.57604166666667,
+            "dec": -10.244138888888887,
+            "az": 211.325628,
+            "el": 54.374219,
+            "dra_deg": 0.33241666666668834,
+            "dra_s": 79.7800000000052,
+            "dra_as": 1177.623280071092,
+            "ddec_as": -2.9999999999972715,
+            "vx": 13.31681,
+            "vy": -9.38146
+          },
+          {
+            "trk": "W0PT0C",
+            "num": "20008",
+            "name": "(20008) Adacarrera",
+            "day_f": 9.26995,
+            "jd": 2452860.76995,
+            "ra": 241.19395833333334,
+            "dec": -20.83225,
+            "az": 203.269576,
+            "el": 45.124682,
+            "dra_deg": 0.3317916666666747,
+            "dra_s": 79.63000000000193,
+            "dra_as": 1116.3636073221394,
+            "ddec_as": -20.799999999995578,
+            "vx": 22.13648,
+            "vy": 6.371016
+          },
+          {
+            "trk": "W0PTS2",
+            "num": "11182",
+            "name": "(11182) 1998 GM6",
+            "day_f": 9.27155,
+            "jd": 2452860.77155,
+            "ra": 241.11991666666668,
+            "dec": -15.763527777777778,
+            "az": 207.236278,
+            "el": 49.462534,
+            "dra_deg": 0.3307916666666415,
+            "dra_s": 79.38999999999396,
+            "dra_as": 1146.0634668962618,
+            "ddec_as": -6.000000000000938,
+            "vx": 15.88678,
+            "vy": -15.5479
+          },
+          {
+            "trk": "W0Q56G",
+            "num": "17448",
+            "name": "(17448) 1990 HU1",
+            "day_f": 9.29634,
+            "jd": 2452860.79634,
+            "ra": 242.11337499999996,
+            "dec": -5.808916666666667,
+            "az": 226.656126,
+            "el": 53.213696,
+            "dra_deg": 0.32854166666660944,
+            "dra_s": 78.84999999998627,
+            "dra_as": 1176.6765431201952,
+            "ddec_as": -19.900000000000873,
+            "vx": 19.89477,
+            "vy": -23.4443
+          },
+          {
+            "trk": "W0Q7KV",
+            "num": "43640",
+            "name": "(43640) 2002 EF33",
+            "day_f": 9.30145,
+            "jd": 2452860.80145,
+            "ra": 243.85575,
+            "dec": -9.306055555555556,
+            "az": 223.014181,
+            "el": 50.536707,
+            "dra_deg": 0.33041666666665037,
+            "dra_s": 79.29999999999609,
+            "dra_as": 1173.8445516780114,
+            "ddec_as": -32.200000000003115,
+            "vx": 18.60722,
+            "vy": -23.5804
+          },
+          {
+            "trk": "W0Q8KR",
+            "num": "2274",
+            "name": "(2274) Ehrsson",
+            "day_f": 9.30359,
+            "jd": 2452860.80359,
+            "ra": 306.68695833333334,
+            "dec": -21.64847222222222,
+            "az": 138.205869,
+            "el": 34.991876,
+            "dra_deg": 0.36616666666668607,
+            "dra_s": 87.88000000000466,
+            "dra_as": 1225.2203937360603,
+            "ddec_as": -43.799999999995975,
+            "vx": -34.6823,
+            "vy": -6.159
+          },
+          {
+            "trk": "W0Q9AJ",
+            "num": "4727",
+            "name": "(4727) Ravel",
+            "day_f": 9.30468,
+            "jd": 2452860.80468,
+            "ra": 305.64845833333334,
+            "dec": -19.011083333333332,
+            "az": 137.243523,
+            "el": 37.843141,
+            "dra_deg": 0.3611666666666338,
+            "dra_s": 86.6799999999921,
+            "dra_as": 1229.2813448443064,
+            "ddec_as": -31.49999999999693,
+            "vx": -28.851,
+            "vy": -10.0109
+          },
+          {
+            "trk": "W0QJV0",
+            "num": "1644",
+            "name": "(1644) Rafita",
+            "day_f": 9.32726,
+            "jd": 2452860.82726,
+            "ra": 306.8739166666667,
+            "dec": -12.355972222222222,
+            "az": 138.165366,
+            "el": 47.233561,
+            "dra_deg": 0.3535833333333471,
+            "dra_s": 84.86000000000331,
+            "dra_as": 1243.4158159799197,
+            "ddec_as": -33.39999999999819,
+            "vx": -34.0925,
+            "vy": -5.41492
+          },
+          {
+            "trk": "W0QKCY",
+            "num": "70160",
+            "name": "(70160) 1999 NJ45",
+            "day_f": 9.32834,
+            "jd": 2452860.82834,
+            "ra": 306.6578333333333,
+            "dec": -9.717638888888889,
+            "az": 136.2708,
+            "el": 49.625123,
+            "dra_deg": 0.34762499999999363,
+            "dra_s": 83.42999999999847,
+            "dra_as": 1233.493634496349,
+            "ddec_as": -26.900000000001967,
+            "vx": -30.467,
+            "vy": -14.9629
+          }
+        ]
+      },
+      "cluster_2_2000_04_29": {
+        "date": "2000-04-29",
+        "n_obs": 54,
+        "n_tracklets": 18,
+        "mechanism": "Exact constant RA offset dRA = +88.017 +- 0.020 s (+0.36674 deg) with near-zero Dec offset (-0.74 +- 0.78\").",
+        "horizons_verified_tracklets": 6,
+        "horizons_raw_1d_rms_arcsec": 874.94,
+        "horizons_after_minus_88p017s_ra_1d_rms_arcsec": 0.764,
+        "horizons_receipts": [
+          {
+            "date": "2000-04-29",
+            "trk": "JTG4EA",
+            "num": "3772",
+            "name": "(3772) Piaf",
+            "n_obs": 3,
+            "mean_dra_s": 87.99333333333152,
+            "std_dra_as": 0.05948850681981324,
+            "mean_dra_as": 1209.4965771346576,
+            "mean_ddec_as": 0.4666666666622632,
+            "std_ddec_as": 0.38586123008936657
+          },
+          {
+            "date": "2000-04-29",
+            "trk": "JTGJVY",
+            "num": "47593",
+            "name": "(47593) 2000 AF204",
+            "n_obs": 3,
+            "mean_dra_s": 88.03666666666686,
+            "std_dra_as": 0.07352350362720925,
+            "mean_dra_as": 1214.6935535171344,
+            "mean_ddec_as": -0.9333333333287896,
+            "std_ddec_as": 0.3299831645566376
+          },
+          {
+            "date": "2000-04-29",
+            "trk": "JTGJDO",
+            "num": "4352",
+            "name": "(4352) Kyoto",
+            "n_obs": 3,
+            "mean_dra_s": 88.01999999999907,
+            "std_dra_as": 0.007011163942680526,
+            "mean_dra_as": 1227.899309403131,
+            "mean_ddec_as": -1.0333333333321093,
+            "std_ddec_as": 0.1699673171164835
+          },
+          {
+            "date": "2000-04-29",
+            "trk": "JTG3V8",
+            "num": "1393",
+            "name": "(1393) Sofala",
+            "n_obs": 3,
+            "mean_dra_s": 87.9966666666678,
+            "std_dra_as": 0.0733664411102422,
+            "mean_dra_as": 1245.3697262293592,
+            "mean_ddec_as": 0.03333333332875554,
+            "std_ddec_as": 0.16996731712400834
+          },
+          {
+            "date": "2000-04-29",
+            "trk": "JTGIB6",
+            "num": "6325",
+            "name": "(6325) 1991 EA1",
+            "n_obs": 3,
+            "mean_dra_s": 88.01000000000386,
+            "std_dra_as": 0.010167813326324179,
+            "mean_dra_as": 1259.0156187861921,
+            "mean_ddec_as": -1.6666666666637298,
+            "std_ddec_as": 0.6018490028365806
+          },
+          {
+            "date": "2000-04-29",
+            "trk": "JTGIB7",
+            "num": "6390",
+            "name": "(6390) Hirabayashi",
+            "n_obs": 3,
+            "mean_dra_s": 88.03999999999633,
+            "std_dra_as": 0.11512044834144529,
+            "mean_dra_as": 1266.4796072707315,
+            "mean_ddec_as": -1.2999999999962597,
+            "std_ddec_as": 0.2943920288791615
+          }
+        ]
+      },
+      "smaller_wcs_offset_nights_horizons_verified": [
+        {
+          "date": "2004-04-30",
+          "n_obs": 27,
+          "n_tracklets": 9,
+          "mechanism": "WCS offset dRA \u2248 -5.18s (-72\"), dDec \u2248 +47.5\"",
+          "horizons_receipts": [
+            {
+              "date": "2004-04-30",
+              "trk": "YPN91S",
+              "num": "14257",
+              "name": "(14257) 2000 AR97",
+              "n_obs": 3,
+              "mean_dra_s": -5.063333333332594,
+              "std_dra_as": 0.17384880924997423,
+              "mean_dra_as": -70.57441047957666,
+              "mean_ddec_as": 49.46666666666886,
+              "std_ddec_as": 0.047140452084687506
+            },
+            {
+              "date": "2004-04-30",
+              "trk": "YPN91U",
+              "num": "4501",
+              "name": "(4501) Eurypylos",
+              "n_obs": 3,
+              "mean_dra_s": -5.1233333333334485,
+              "std_dra_as": 0.06554602268376253,
+              "mean_dra_as": -71.33988455883876,
+              "mean_ddec_as": 43.39999999999549,
+              "std_ddec_as": 0.14142135623898963
+            },
+            {
+              "date": "2004-04-30",
+              "trk": "YPN91W",
+              "num": "7506",
+              "name": "(7506) Lub",
+              "n_obs": 3,
+              "mean_dra_s": -5.346666666662259,
+              "std_dra_as": 0.06551645982890573,
+              "mean_dra_as": -74.40945541410478,
+              "mean_ddec_as": 49.666666666675496,
+              "std_ddec_as": 0.12472191289242725
+            }
+          ]
+        },
+        {
+          "date": "2006-07-05",
+          "n_obs": 18,
+          "n_tracklets": 6,
+          "mechanism": "WCS offset dRA \u2248 -3.4..-6.5s (-50..-94\"), dDec \u2248 -8..-109\"",
+          "horizons_receipts": [
+            {
+              "date": "2006-07-05",
+              "trk": "20UCD7",
+              "num": "27477",
+              "name": "(27477) 2000 GT85",
+              "n_obs": 3,
+              "mean_dra_s": -3.360000000002401,
+              "std_dra_as": 0.12183291846873526,
+              "mean_dra_as": -50.15189393164061,
+              "mean_ddec_as": -15.800000000000125,
+              "std_ddec_as": 0.14142135623748234
+            },
+            {
+              "date": "2006-07-05",
+              "trk": "20VHR6",
+              "num": "1559",
+              "name": "(1559) Kustaanheimo",
+              "n_obs": 3,
+              "mean_dra_s": -6.493333333328337,
+              "std_dra_as": 0.18124465995083294,
+              "mean_dra_as": -94.32382803913224,
+              "mean_ddec_as": -7.833333333331893,
+              "std_ddec_as": 0.12472191289413634
+            },
+            {
+              "date": "2006-07-05",
+              "trk": "a0aTg6F",
+              "num": "2523",
+              "name": "(2523) Ryba",
+              "n_obs": 3,
+              "mean_dra_s": -5.309999999990396,
+              "std_dra_as": 0.20432481024434065,
+              "mean_dra_as": -76.70388554737605,
+              "mean_ddec_as": -67.46666666666954,
+              "std_ddec_as": 0.2624669291361233
+            },
+            {
+              "date": "2006-07-05",
+              "trk": "20VCQ6",
+              "num": "792",
+              "name": "(792) Metcalfia",
+              "n_obs": 3,
+              "mean_dra_s": -4.983333333329938,
+              "std_dra_as": 0.14105335650338158,
+              "mean_dra_as": -74.56653829489619,
+              "mean_ddec_as": -108.86666666666686,
+              "std_ddec_as": 0.04714045207941534
+            }
+          ]
+        },
+        {
+          "date": "2003-10-02",
+          "n_obs": 18,
+          "n_tracklets": 6,
+          "mechanism": "WCS offset dRA \u2248 +2.81s (+39\"), dDec = -55.55\"",
+          "horizons_receipts": [
+            {
+              "date": "2003-10-02",
+              "trk": "WKK2X7",
+              "num": "38458",
+              "name": "(38458) 1999 TP12",
+              "n_obs": 3,
+              "mean_dra_s": 2.7533333333303744,
+              "std_dra_as": 0.06554305251322853,
+              "mean_dra_as": 38.2802948045806,
+              "mean_ddec_as": -55.53333333334223,
+              "std_ddec_as": 0.12472191289242725
+            },
+            {
+              "date": "2003-10-02",
+              "trk": "WKKJVR",
+              "num": "3906",
+              "name": "(3906) Chao",
+              "n_obs": 3,
+              "mean_dra_s": 2.859999999991487,
+              "std_dra_as": 0.11409257338477997,
+              "mean_dra_as": 39.83934302410876,
+              "mean_ddec_as": -55.56666666666672,
+              "std_ddec_as": 0.0942809041573167
+            }
+          ]
+        },
+        {
+          "date": "2003-10-21",
+          "n_obs": 15,
+          "n_tracklets": 5,
+          "mechanism": "WCS offset dRA \u2248 -1.9..-3.6s (-26..-51\"), dDec \u2248 -33..-55\"",
+          "horizons_receipts": [
+            {
+              "date": "2003-10-21",
+              "trk": "WRHCOO",
+              "num": "2989",
+              "name": "(2989) Imago",
+              "n_obs": 3,
+              "mean_dra_s": -3.6200000000008004,
+              "std_dra_as": 3.5186993638658256e-05,
+              "mean_dra_as": -51.462945739852806,
+              "mean_ddec_as": -39.33333333333735,
+              "std_ddec_as": 0.18856180832066255
+            },
+            {
+              "date": "2003-10-21",
+              "trk": "WRGGZY",
+              "num": "5003",
+              "name": "(5003) Silvanominuto",
+              "n_obs": 3,
+              "mean_dra_s": -1.883333333335031,
+              "std_dra_as": 0.06584983981614105,
+              "mean_dra_as": -26.309416788675748,
+              "mean_ddec_as": -54.999999999996874,
+              "std_ddec_as": 0.14142135623296048
+            },
+            {
+              "date": "2003-10-21",
+              "trk": "WRHCON",
+              "num": "12913",
+              "name": "(12913) 1998 SR130",
+              "n_obs": 3,
+              "mean_dra_s": -3.6200000000008004,
+              "std_dra_as": 0.20085864308437107,
+              "mean_dra_as": -51.44976508090403,
+              "mean_ddec_as": -33.366666666663036,
+              "std_ddec_as": 0.047140452081672925
+            }
+          ]
+        }
+      ],
+      "minor_non_amos_below_horizon_outliers": [
+        {
+          "date": "2005-01-09",
+          "n_obs": 6,
+          "n_tracklets": 2,
+          "trks": [
+            "EC158",
+            "/5325"
+          ],
+          "band_cat": "RV",
+          "tgt_alt_range": [
+            -53.6,
+            -48.2
+          ]
+        },
+        {
+          "date": "2001-06-06",
+          "n_obs": 2,
+          "n_tracklets": 1,
+          "trks": [
+            "q00R87T"
+          ],
+          "band_cat": "Ro",
+          "tgt_alt_range": [
+            -35.6,
+            -31.9
+          ]
+        },
+        {
+          "date": "2002-01-18",
+          "n_obs": 1,
+          "n_tracklets": 1,
+          "trks": [
+            "ChNoX13"
+          ],
+          "band_cat": "Cv",
+          "tgt_alt_range": [
+            -60.9,
+            -60.9
+          ]
+        }
+      ]
+    }
+  }
+}
